@@ -55,6 +55,8 @@ Q.loadBank = function () {
 /* ---------- Loggen: {pid:{n:namn, e:[[tid, frågeid, rätt, kategoriindex]]}} ---------- */
 Q.log = Q.load('log', {});
 Q.hooks = Q.load('krokar', {});
+/* Kort berättelse om svaret, samma på tv och mobil */
+Q.about = function (q) { var t = [q.f, q.t].filter(Boolean).join(' '); return t ? Q.el('div', { class: 'fakta' }, [Q.el('h2', {}, 'Värt att veta'), Q.el('p', {}, t)]) : null; };
 Q.addEvents = function (pid, name, ev) {
   var p = Q.log[pid] || (Q.log[pid] = { n: name, e: [] }), have = {}, added = 0;
   if (name) p.n = name;

@@ -4,6 +4,8 @@ Quizträning för två eller fler. Tv:n visar frågorna, mobilerna ansluter med 
 
 - `docs/` är hela webbplatsen. Den är statisk och kan ligga på till exempel GitHub Pages.
 - `bank/` innehåller frågorna. Format: `# kategori|underkategori|källa|länk` och sedan `fråga|svar|fel; fel; fel|minneskrok|fakta`.
+- `bank/svar/` innehåller minneskrokarna och berättelserna som visas med svaret. Format: `nyckel|minnesord|scen|berättelse`. De ersätter kroken i `bank/`. `node build.js` skriver ut frågor som saknar krok eller berättelse.
+- `sprak.json` rättar språknamn i de automatiska landfakta.
 - `node build.js` bygger `docs/fragor.json`, `docs/karta.json` och flaggorna. Handskrivna frågor tas bara med om källans länk står i `bank/kontrollerat.txt`, det vill säga när fakta är jämförda med källan.
 - `python3 krediter.py <mutopiamapp>` bygger `docs/om.html` med licenser.
 

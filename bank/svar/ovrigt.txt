@@ -1,0 +1,197 @@
+# nyckel|minnesord|bild|berättelse
+lan:Skåne|Sko|Sverige står i en sko längst ner. Den luktar spettekaka.|Danskt fram till freden i Roskilde 1658. Slättland, slott och Öresundsbron, som öppnade 2000.
+lan:Blekinge|Bleka ben|Bleka ben doppas i Östersjön längst ner till höger.|Kallas Sveriges trädgård. Danskt till 1658. Örlogsstaden Karlskrona är världsarv.
+lan:Öland|Öl på högkant|En lång ölburk ligger och guppar bredvid Kalmar.|Sveriges minsta landskap till ytan. Ölandsbron, drygt 6 kilometer, öppnade 1972. Alvaret är världsarv.
+lan:Halland|Hall|Du går genom en lång hall på västkusten, med badlakan på alla krokar.|Blev svenskt på riktigt först 1645. Tylösand och Varberg är kända badorter.
+lan:Småland|Små stugor|Små röda stugor står tätt i Sydsveriges mage. En av dem är full av Ikealådor.|Astrid Lindgrens, Linnés och Ikeas landskap. Stenig jord fick många att utvandra till Amerika på 1800-talet.
+lan:Gotland|Gott|Ett gott får sitter ensamt på en ö mitt i Östersjön.|Visby ringmur från 1200-talet är världsarv. Raukarna vid kusten är rester av urgamla korallrev.
+lan:Västergötland|Väst mellan sjöar|Någon hänger en väst på tork mellan Vänern och Vättern. Den når ända till Göteborg.|Ett av rikets äldsta centra. I Skara finns Sveriges äldsta stift, och tranorna dansar vid Hornborgasjön.
+lan:Östergötland|Öster om Vättern|Du åker båt österut från Vättern, genom slussarna i Göta kanal, rakt in i en ostkaka.|Birgitta grundade klostret i Vadstena. Rökstenen har den längsta kända runinskriften.
+lan:Bohuslän|Bohus = båthus|Båthus står på rad på klipporna upp mot Norge.|Norskt till 1658. Hällristningarna i Tanum är omkring 3 000 år gamla och världsarv.
+lan:Dalsland|Liten dal|En liten dal ligger klämd mellan Vänern och Norge och ropar: "Glöm inte mig!"|Glest befolkat med många sjöar. I Håverud går kanalen på en bro över forsen.
+lan:Närke|Nära|Örebro slott är nära allt, för det står mitt i.|Ett av Sveriges minsta landskap. Centralort är Örebro. Kumla är känt för sin skoindustri och sitt fängelse.
+lan:Södermanland|Söderman|En man vid namn Söder badar söder om Mälaren.|Gripsholms slott med lejonet som ser konstigt ut ligger här. Södra Stockholm hör till landskapet.
+lan:Värmland|Varm|En varm filt ligger över Vänern. Selma Lagerlöf sitter under den.|Selma Lagerlöfs Mårbacka och Gustaf Frödings hembygd. Skogsfinnar flyttade hit på 1600-talet.
+lan:Västmanland|Man i väst|En man i väst gräver silver norr om Mälaren.|Silvret i Sala var viktigt för Gustav Vasas rike. Engelsbergs bruk är världsarv.
+lan:Uppland|Upp|Du åker rulltrappa upp från Stockholm och hamnar vid en runsten.|Har flest runstenar i världen, över 1 000. Uppsala har Nordens äldsta universitet, från 1477.
+lan:Gästrikland|Gäst|En gäst knackar på Norrlands dörr med kaffe från Gävle under armen.|Gävlebocken brinner ofta före jul. Sandviken växte upp kring stålverket.
+lan:Dalarna|Dalahäst|En dalahäst dricker ur Siljan, mitt i Sveriges midja.|Falu koppargruva var viktig för stormaktstiden och gav den röda färgen. Vasaloppet går från Sälen till Mora.
+lan:Hälsingland|Hälsa|Du hälsar på i en jättelik målad bondgård vid kusten.|Sju hälsingegårdar är världsarv för sina målade festrum. Hudiksvall och Bollnäs ligger här.
+lan:Härjedalen|Härja|En björn härjar i en hög dal mot Norge.|Hör till de glesast befolkade landskapen. Var norskt till 1645. Sveriges högst belägna tätorter ligger här.
+lan:Medelpad|Medelstor iPad|Någon tappar en medelstor iPad i Sundsvall, mitt på kusten.|Sundsvall brann 1888 och byggdes upp i sten. Landskapet har präglats av sågverk. En stor strejk hölls här 1879.
+lan:Ångermanland|Ånger|En ångbåt ångrar sig och vänder vid Höga kusten.|Höga kusten har höjt sig nästan 300 meter sedan istiden, mest i världen, och är världsarv. I Ådalen sköts fem människor 1931.
+lan:Jämtland|Jämnt i mitten|Storsjöodjuret balanserar jämnt på Sveriges mittpunkt.|Var norskt till 1645. Storsjön sägs ha ett odjur, och Åre är landets största skidort.
+lan:Västerbotten|Ost|En rund ost rullar längs kusten och stannar i Umeå.|Västerbottensosten görs i Burträsk. Författarna Sara Lidman och P.O. Enquist kom härifrån.
+lan:Lappland|Störst|Den största pusselbiten passar överst, längs hela fjällkedjan.|Sveriges största landskap och en stor del av Sápmi. Laponia är världsarv för både natur och samisk kultur.
+lan:Norrbotten|Botten längst upp|Någon har vänt kartan upp och ner, så botten hamnar högst upp vid Finland.|Kalix löjrom har skyddad beteckning. Gammelstads kyrkstad i Luleå är världsarv.
+blo:Bohuslän|Kaprifol = kapris i folie|Någon kastar kapris i folie på en sjöbod, och en doftande ros klättrar upp.|
+blo:Dalsland|Förgätmigej = glöm mig inte|Den bortglömda lilla dalen ropar "glöm mig inte!" och räcker fram en blå blomma.|
+blo:Gotland|Murgröna = grön mur|Visby ringmur blir helt grön över en natt.|
+blo:Gästrikland|Konvalj = gäst med klocka|Gästen vid dörren ringer på med små vita klockor.|
+blo:Halland|Ginst = ginger|En hårig rödhårig gäst står i hallen och blommar gult.|
+blo:Hälsingland|Lin = linne|Du hälsar, och handduken i linne hälsar tillbaka.|
+blo:Jämtland|Brunkulla = brun kulla|En kulla i brunt simmar med Storsjöodjuret och doftar vanilj.|
+blo:Lappland|Fjällsippa = fjäll som sippar|Ett fjäll sippar te ur en vit blomma.|
+blo:Norrbotten|Åkerbär|En isbrytare kör rakt in i en åker full av röda bär.|
+blo:Närke|Gullviva = gull|"Gull, kom nära", säger blomman med gula nycklar.|
+blo:Skåne|Prästkrage|En skånsk präst har en krage så stor att gässen landar på den.|
+blo:Småland|Linnea = Linné|Linné från Småland knäpper rosa klockor i skjortan. Han döptes inte efter blomman, den döptes efter honom.|
+blo:Södermanland|Näckros = näck|Söderman badar näck och en vit ros flyter dit och hjälper till.|
+blo:Uppland|Kungsängslilja|Kungen ligger på en äng utanför Uppsala. Rutiga klockor hänger över näsan.|
+blo:Värmland|Skogsstjärna|En stjärna har fallit ner i Värmlands djupaste skog och lyser vitt med sju blad.|
+blo:Västerbotten|Kung Karls spira|Kung Karl rör i ostgrytan med sin höga gula spira.|
+blo:Västergötland|Ljung = blixt|Det ljungar till, och hela heden i väst blir lila.|
+blo:Västmanland|Mistel|Två män i väst råkar stå under misteln.|
+blo:Ångermanland|Styvmorsviol|Styvmor ångrar sig och spelar upp en ursäkt på viol.|
+blo:Öland|Solvända|Blomman vänder sig efter solen på alvaret. I hela världen finns den bara här.|
+blo:Östergötland|Blåklint|En klint av blått växer rakt upp ur Göta kanal.|
+dju:Blekinge|Ekoxe = ek och oxe|En oxe med horn som bockar kryper uppför en blek ek.|
+dju:Bohuslän|Knubbsäl|En knubbig säl har kilat fast sig i dörren till båthuset.|
+dju:Dalarna|Berguv|En uv landar på en dalahäst. Hästen blir förvånad.|
+dju:Dalsland|Korp|Ur en liten dal lyfter en korp med hela dalen i näbben.|
+dju:Gotland|Igelkott|Alla väntar sig ett får. In rullar en igelkott och tar priset.|
+dju:Gästrikland|Tjäder|Gästen på trappan är en tjäder som burrar upp sig och kräver kaffe.|
+dju:Halland|Lax|En lax hoppar genom brevinkastet rakt in i hallen.|
+dju:Hälsingland|Lodjur|Ett lodjur med tofsar på öronen räcker fram tassen och hälsar.|
+dju:Härjedalen|Björn|En björn härjar i dalen. Den har tagit sig ner från fjället för att plundra ett fikabord.|
+dju:Jämtland|Älg|En älg balanserar två brickor jämnt på hornen.|
+dju:Lappland|Fjällräv|En fjällräv drar på sig vita strumpor på den största pusselbiten.|
+dju:Medelpad|Skogshare|En hare i medelstorlek springer i väg med din iPad.|
+dju:Norrbotten|Lavskrika|En orange fågel skriker så att laven lossnar, längst uppe i norr.|
+dju:Närke|Hasselmus|En pytteliten mus sover så nära dig att du hör den snarka.|
+dju:Skåne|Kronhjort|En hjort med krona trampar i rapsen och kräver Skåne tillbaka.|
+dju:Småland|Utter|En utter glider på rygg genom Glasriket med en vas på magen.|
+dju:Södermanland|Fiskgjuse|En fågel dyker efter fisk framför Gripsholm och får upp lejonet.|
+dju:Uppland|Havsörn|En örn kommer från havet och åker rulltrappan upp.|
+dju:Värmland|Varg|En varg värmer tassarna vid Selmas brasa.|
+dju:Västerbotten|Storspov|En fågel med böjd näbb äter ost genom hålen.|
+dju:Västergötland|Trana|Tusentals tranor i väst dansar tango vid Hornborgasjön.|
+dju:Västmanland|Rådjur|Ett rådjur i väst frågar en man om råd.|
+dju:Ångermanland|Bäver|En bäver bygger en damm och ångrar sig när vardagsrummet svämmar över.|
+dju:Öland|Näktergal|En galen näktergal sjunger hela natten från en väderkvarn.|
+dju:Östergötland|Knölsvan|En svan med knöl i pannan har kört in i slussporten.|
+sta:Falun|Falukorv|En falukorv sticker upp ur ett rött gruvhål i Dalarna.|Gruvan bröts i omkring tusen år och stängde 1992. Den är världsarv.
+sta:Nyköping|Ny köping|Någon köper en ny nyckel. Den gamla ligger i ån, dit kungen kastade den.|Vid Nyköpings gästabud 1317 fängslade kung Birger sina bröder. Nyckeln ska ha kastats i ån.
+sta:Härnösand|Här, i nöd, sand|"Här är sand", säger du där Höga kusten börjar.|Länsresidens i Västernorrland. Bland de första i Sverige med elektrisk gatubelysning, 1885.
+sta:Karlskrona|Karls krona|Karl tappar kronan i havet längst ner till höger. Flottan letar.|Grundades 1680 av Karl XI som bas för flottan. Örlogsstaden är världsarv.
+sta:Mariestad|Maria|Maria badar vid Vänerns östra strand.|Grundades 1583 av den blivande Karl IX och är uppkallad efter hans hustru Maria.
+sta:Vänersborg|Vänerns borg|En borg av vänner står på Vänerns södra spets.|Kallas lilla Paris. Tvillingbergen Halle- och Hunneberg med sina älgar ligger intill.
+sta:Borlänge|Borr länge|Du borrar länge bredvid falukorven.|Växte med järnverk och pappersbruk. Sångaren Jussi Björling föddes här.
+sta:Västerås|Väster om Uppsala|En ås ligger väster om Uppsala, och gurkor växer på den.|Kallas Gurkstaden. Asea, som blev ABB, växte här, och H&M startade här 1947.
+sta:Bollnäs|Boll på näsan|En boll balanserar på Hälsinglands näsa.|Känt för bandy och för hälsingegårdar i närheten.
+sta:Gävle|Gavel|En bock av halm lutar sig mot en gavel vid havet. Den brinner.|Norrlands äldsta stad, med stadsrättigheter från 1446. Gävlebocken sätts upp sedan 1966.
+sta:Kalmar|Kall mar|Du doppar foten i kallt vatten mitt emot Öland.|Kalmarunionen slöts här 1397. Slottet blev ett renässansslott under Gustav Vasas söner.
+sta:Växjö|Växer ur sjö|En sjö växer mitt i Småland.|Domkyrkan har två spetsiga torn. Staden har länge kallat sig Europas grönaste.
+sta:Örebro|Öre på en bro|Ett öre rullar över en bro mitt i Sverige.|Bernadotte valdes till tronföljare här 1810. Slottet ligger på en ö i Svartån.
+sta:Norrköping|Norr om Linköping|Någon köper bomull norrut. Den bor vid en liten vik.|Kallades Sveriges Manchester för sin textilindustri. Hällristningarna i Himmelstalund är tusentals.
+sta:Halmstad|Halm|En stad av halm står vid stranden på västkusten. Blås inte.|Danmarks och Sveriges kungar träffades ofta här. Halmstadgruppen var surrealister. Roxette bildades här.
+sta:Karlstad|Karls stad|En karl står med solen i ögonen vid Vänerns norra strand.|Uppkallad efter Karl IX. Unionen med Norge upplöstes efter förhandlingar här 1905.
+sta:Skellefteå|Skalle|En skalle av guld ligger vid Bottenvikens kust.|Kallas Guldstaden efter gruvan i Boliden. Kulturhuset Sara är ett av världens högsta trähus.
+sta:Visby|Vispa|Du vispar grädde i ett runt torn på Gotland.|Hansestad med en av Europas bäst bevarade ringmurar. Danskt från 1361, då Valdemar Atterdag erövrade ön.
+sta:Trollhättan|Trollets hätta|Ett troll tappar hättan i fallen söder om Vänern.|Saab byggde bilar här till 2011. Filmstudion har gett smeknamnet Trollywood.
+sta:Borås|Bo på ås|Du bor på en ås av tyg öster om Göteborg.|Centrum för textil och postorder. Staden är full av skulpturer, bland annat en nio meter hög Pinocchio.
+sta:Kristianstad|Kristian|Kung Kristian sitter i östra Skåne och äter äppelkaka.|Grundades 1614 av den danske kungen Kristian IV. Här finns Sveriges lägsta punkt, drygt två meter under havet.
+sta:Helsingborg|Hälsning|Du står i Skånes smalaste ände och hälsar på Danmark. De hälsar tillbaka.|Bara fyra kilometer till Helsingør. Slottstornet Kärnan är från medeltiden.
+sta:Jönköping|Jon köper|Jon köper tändstickor vid Vätterns södra spets och tänder.|Säkerhetständstickorna gjorde staden världsberömd. Dreamhack och Husqvarna hör också hit.
+sta:Örnsköldsvik|Örn och sköld|En örn med sköld landar på en hockeyrink vid kusten.|Peter Forsberg och bröderna Sedin kommer härifrån. Kallas Ö-vik.
+sta:Linköping|Lin|Ett flygplan av lin landar mitt i Östergötland.|Saab bygger stridsflyg här. Vid Linköpings blodbad 1600 avrättades fem adelsmän.
+sta:Östersund|Öster om sundet|Ett odjur simmar i sundet mitt i Sverige.|Jämtlands enda stad. Skidskytte och gastronomi. Storsjöodjuret var fridlyst 1986–2005.
+sta:Kiruna|Kyrka på hjul|En kyrka rullar längst uppe i norr.|Sveriges nordligaste stad, med gruva, ishotell i Jukkasjärvi och rymdbasen Esrange.
+sta:Umeå|Hm, å|"Um, å?" säger björken vid kusten.|Kallas björkarnas stad. Europas kulturhuvudstad 2014. Stadens universitet grundades 1965.
+sta:Uppsala|Upp till salen|Du går upp till en stor sal norr om Stockholm.|Universitetet är från 1477. Domkyrkan är Nordens högsta. I Gamla Uppsala ligger kungshögarna.
+sta:Göteborg|Göte och borg|Göte bor i en borg med räka i handen på västkusten.|Grundades 1621 av Gustav II Adolf, med hjälp av nederländare. Liseberg öppnade 1923.
+sta:Luleå|Lull|Någon lullar ut på isen i norra Bottenviken.|Isen på havet plogas till promenadväg varje vinter. Kyrkstaden i Gammelstad är världsarv.
+sta:Sundsvall|Sund och vall|En drake av sten sover på en vall vid ett sund.|Kallas Stenstaden efter branden 1888. Drakar står utställda över stan.
+sta:Malmö|Malm-ö|En ö av malm ligger längst ner, med bro till Danmark och falafel i handen.|Öresundsbron öppnade 2000. Skyskrapan Turning Torso är 190 meter. Zlatan växte upp i Rosengård.
+sta:Stockholm|Stock och holme|En stock flyter i land på en holme där Mälaren möter havet.|Nämns första gången 1252. Byggd på fjorton öar. Nobelpriset delas ut här den 10 december.
+kon:Mona Lisa|Leonardo = lejon|Ett lejon ler hemlighetsfullt med tassarna i kors.|Målad i början av 1500-talet på poppelträ. Stals från Louvren 1911 av Vincenzo Peruggia och hittades två år senare. Leonardo ritade också flygmaskiner.
+kon:Stjärnenatt|van Gogh = van att gå|Han är van att gå under himlen. I natt snurrar den.|Målad i juni 1889 på mentalsjukhuset i Saint-Rémy, ur minnet. Hänger på MoMA i New York.
+kon:Café Terrace at Night|van Gogh = gult|Van Gogh dricker kaffe så gult att det lyser upp gatan.|Målad i Arles 1888. Den första av hans tavlor med stjärnhimmel. Kaféet finns i Arles.
+kon:Potatisätarna|van Gogh = potatis före solros|Innan solrosorna fanns bara potatis. Fem personer delar ett fat i mörkret.|Målad i Nuenen i Nederländerna 1885. Han ville visa bönder som grävt upp maten med egna händer.
+kon:Skriet|Munch = munk|Du tappar en munk i fjorden och tar dig för kinderna.|Först 1893. Munch skrev att han kände ett stort skri genom naturen när himlen blev blodröd. Utsikten är från Ekeberg i Oslo.
+kon:Flicka med pärlörhänge|Vermeer = värme|Värmen från fönstret glänser i en enda pärla.|Målad omkring 1665 i Delft. Ingen vet vem flickan är. Vermeer dog skuldsatt och bara omkring 35 målningar är kända.
+kon:Nattvakten|Rembrandt = rem i brand|Vaktens rem tar eld och lyser upp en flicka i guld.|Målad 1642 och hänger i Rijksmuseum. Motivet är dagsljus: mörk fernissa gav den namnet. Tre gånger har den attackerats.
+kon:Impression, soluppgång|Monet = mynt|Ett orange mynt rullar upp ur dimman i hamnen.|Målad i Le Havre 1872. En kritiker använde titeln som skällsord, och så fick impressionismen sitt namn.
+kon:Venus födelse|Botticelli = bottnar i celler|Venus stiger ur en snäcka och frågar om det är djupt. "Nej, det bottnar!"|Målad i Florens på 1480-talet för kretsen kring familjen Medici. Hänger i Uffizierna.
+kon:Kyssen|Klimt = klippt|Någon har klippt guldfolie och lindat den runt två som kysser.|Målad 1907–1908 med äkta bladguld. Klimts pappa var guldgravör. Hänger på Belvedere i Wien.
+kon:Las Meninas|Velázquez = velar|Målaren velar: är det dig eller kungen han målar?|Målad 1656. Prinsessan Margareta står i mitten, kungaparet syns i en spegel och målaren själv till vänster. Hänger på Prado.
+kon:Under vågen utanför Kanagawa|Hokusai = "hoppsan!"|En våg reser sig och ropar "hokusaj!" över tre små båtar.|Ett träsnitt från omkring 1831 i serien 36 vyer av berget Fuji. Fuji är den lilla toppen i mitten. Hokusai var då omkring 70 år.
+kon:Friheten på barrikaderna|Delacroix = de la croa|En groda, "croa", med trikolor leder folket över barrikaden.|Skildrar julirevolutionen 1830, inte den stora 1789. Friheten kallas Marianne. Hänger på Louvren.
+kon:Vandraren över dimhavet|Friedrich = frid|Han står i frid med ryggen mot dig och väntar på att dimman ska säga något.|Målad omkring 1818. Den tyska romantikens mest kända bild. Friedrich föddes i Greifswald, som då var svenskt.
+kon:American Gothic|Wood = trä|Ett hus av trä, en man av trä, en högaffel. Ingen ler.|Målad 1930. Modellerna var konstnärens syster och hans tandläkare. Fönstret bakom är gotiskt, därav namnet.
+kon:Söndagseftermiddag på ön La Grande Jatte|Seurat = surrar|Miljoner myggor surrar i olika färger. På håll blir de en park.|Målad 1884–1886 med prickar, tekniken pointillism. Den är över tre meter bred och hänger i Chicago.
+kon:Whistlers mor|Whistler = visslare|Någon visslar på mamma. Hon rör inte en min.|Målad 1871. Den egentliga titeln är Arrangemang i grått och svart nr 1. Hänger på Musée d'Orsay i Paris.
+kon:Tredje maj 1808|Goya = "gå, ja"|En man i vit skjorta sträcker upp armarna. "Gå, ja!" ropar han, men de skjuter.|Målad 1814. Napoleons soldater avrättar spanjorer efter upproret i Madrid. Den påverkade både Manet och Picasso.
+kon:Makarna Arnolfini|Eyck = ek|En spegel av ek hänger bakom paret. Titta noga, någon står i den.|Målad 1434 i Brygge. På väggen står "Jan van Eyck var här". Hänger på National Gallery i London.
+kon:Lustarnas trädgård|Bosch = borrmaskin|En borrmaskin från Bosch löper amok i paradiset bland jättejordgubbar.|En tredelad tavla från omkring 1500: paradiset, lustarna och helvetet. Bosch kom från 's-Hertogenbosch. Hänger på Prado.
+kon:Skolan i Aten|Rafael = ninjasköldpadda|En ninjasköldpadda sätter sig i trappan mellan Platon och Aristoteles.|En fresk i Vatikanen, 1509–1511. Platon pekar uppåt och Aristoteles framåt. Rafael målade in sig själv till höger.
+kon:Olympia|Manet = manet|En manet ligger på divanen och stirrar tillbaka.|Målad 1863 och blev en skandal på Salongen 1865, för att hon så tydligt var en verklig kvinna. Modellen var konstnären Victorine Meurent.
+kon:Roddarfrukosten|Renoir = ren och noir|Lunchen är ren, vinet är noir och en liten hund får sitta på bordet.|Målad 1880–1881 vid restaurang Fournaise vid Seine. Kvinnan med hunden är Aline Charigot, som Renoir gifte sig med.
+kon:Hökärran|Constable = konstapel|En konstapel stoppar en hökärra mitt i ån. "Körkort, tack."|Målad 1821 vid floden Stour i Suffolk. Gjorde succé i Paris 1824. Hänger på National Gallery i London.
+kon:Fighting Temeraire|Turner = turné, vända|Ett spökvitt skepp gör sin sista vända, draget av en svart bogserbåt.|Målad 1838. Skeppet deltog vid Trafalgar 1805 och bogseras här för att skrotas. Turner finns på britternas 20-pundssedel.
+kon:Medusas flotte|Géricault = "ge rika, å!"|På flotten räcker alla upp handen: "Ge oss, å!"|Fregatten Medusa förliste 1816. Av omkring 147 på flotten överlevde 15. Konstnären intervjuade överlevande.
+kon:Marats död|David = David och Goliat|David har besegrat ett badkar. Pennan ligger kvar i handen.|Målad 1793. Revolutionären Marat mördades i badet av Charlotte Corday. Han badade för att lindra en hudsjukdom.
+kon:Axplockerskorna|Millet = millimeter|Tre kvinnor letar säd, millimeter för millimeter.|Målad 1857. Fattiga hade rätt att plocka ax efter skörden. Rika kritiker tyckte att tavlan var farlig.
+kon:Midvinterblot|Larsson = lars-son vid kungen|Larsson bjuder in till blot i Uppsala. Museet tackar nej.|Målad 1915 för Nationalmuseum, som sa nej. Den såldes till Japan och kom hem 1997. Kungen heter Domalde.
+kon:Sändebuden|Holbein = håligt ben|Två rika män står på ett golv där något håligt ligger snett. Det är en dödskalle.|Målad 1533. Dödskallen syns rätt bara från sidan. Holbein var hovmålare hos Henrik VIII. Hänger på National Gallery i London.
+tra:Tall|Tall = lång och solbränd|En lång solbadare med rödorange överkropp håller barren i par.|Tallen är med granen Sveriges vanligaste träd. Den kan bli över 700 år. Barren sitter två och två.
+tra:Gran|Gran = grann julgran|En grann julgran med korta barr runt hela kvisten släpper en lång kotte.|Kottarna hänger och faller hela. En klon av gran i Dalarna, Old Tjikko, har rötter som är omkring 9 550 år.
+tra:Vårtbjörk|Björk = zebra med slokande hår|En vit zebra med svarta sprickor låter håret hänga.|Har små vårtor på de unga kvistarna. Glasbjörken saknar dem. Saven tappas på våren.
+tra:Asp|Asp = darrar|Runda löv darrar fast det inte blåser. De har hört något läskigt.|Bladskaften är platta, så löven rör sig i minsta vind. Aspen sprider sig med rotskott och är viktig för många insekter.
+tra:Rönn|Rönn = rönnbär|En räv tittar på röda bärklasar och säger att de är sura.|Bladen är uppdelade i småblad. En rönn som växer på ett annat träd kallas flygrönn och ansågs magisk.
+tra:Ek|Ek = eko i moln|Bladen är formade som moln, och ollonen har mössor.|Kan bli över tusen år. Rumskulla- eller Kvilleken i Småland är en av Europas grövsta. Hundratals arter lever på gamla ekar.
+tra:Bok|Bok = bok|Du bläddrar i ett träd. Omslaget är slätt och grått som elefanthud.|Växer mest i södra Sverige, och många åker för att se bokskogen slå ut i maj. Nötterna kallas bokollon.
+tra:Ask|Ask = aska|Knopparna är svarta som om någon doppat dem i aska.|Yggdrasil i den nordiska mytologin brukar beskrivas som en ask. Askskottsjukan har gjort trädet akut hotat i Sverige.
+tra:Skogslönn|Lönn = lönnlövshelikopter|Spetsiga stjärnlöv, och frön som landar som helikoptrar.|Blommar gulgrönt innan bladen kommer. Lönnsirap görs främst av en annan art, sockerlönn, i Nordamerika.
+tra:Lind|Lind = lindrar|Ett hjärtformat blad lindras med honung.|Blommorna blir te och drar till sig bin. Linné fick sitt efternamn från en lind i Småland.
+tra:Klibbal|Al = kladdar|Bladet är avhugget i toppen, och små svarta kottar klibbar fast på fingret.|Växer vid vatten och tål att stå blött. Virket ruttnar inte under vatten, och delar av Venedig står på pålar av al.
+tra:Alm|Alm = snedknäppt|Skjortan är snett knäppt: bladet är snett i basen och strävt.|Akut hotad på grund av almsjukan. I almstriden 1971 räddade stockholmare almarna i Kungsträdgården.
+tra:Hägg|Hägg = hägrande vitt|Vita klasar hänger ner och doftar så starkt att du nyser.|Mellan hägg och syren är en kort tid i början av sommaren. Bären är svarta och sträva.
+tra:En|En = ensam|En ensam pelare sticks. Du dricker gin och förlåter den.|En släkting till tall och gran men av cypressfamiljen. Bären tar två till tre år att mogna och ger smak åt gin.
+tra:Idegran|Ide = idé, dålig sådan|En dålig idé: att äta fröet i det fina röda bäret.|Nästan allt är giftigt utom det röda höljet. Kan bli mycket gammal. Användes till långbågar. Ämnet taxol är cancermedicin.
+tra:Lärk|Lärk = lärka som flyger|Lärkan flyger på hösten och tar alla barren med sig.|Lärk är det barrträd som fäller barren varje höst. Då blir det klargult. Virket tål väta bra.
+tra:Sälg|Sälg = säl|En säl med mjuk päls kikar ur varje knopp.|Videkissarna är vårens första viktiga mat för bin och humlor. Bladen är breda och ludna undertill.
+led:Ulf Kristersson|Ulv + krist|En ulv med präktig slips sjunger psalmer i riksdagen och ylar på refrängen.|Moderat, född 1963. Statsminister sedan oktober 2022 och partiledare sedan 2017. Var tidigare socialborgarråd i Stockholm och socialförsäkringsminister.
+led:Haakon VIII|Hake + snögubbe (8)|En snögubbe med enorm haka åker skidor nedför Slottsbacken i Oslo med kronan på sned.|Född 1973, son till Harald V och drottning Sonja. Kung sedan 28 augusti 2026. Gift med Mette-Marit sedan 2001. Dottern Ingrid Alexandra är kronprinsessa.
+led:Frederik X|Fred + ett kryss|En fredsduva sätter ett stort kryss på Lilla sjöjungfruns mage med röd färg.|Född 1968. Blev kung 14 januari 2024, när hans mor Margrethe II abdikerade.
+led:Alexander Stubb|Stubbe|En stubbe sitter i bastun och häller vatten på sig själv. Ångan luktar finsk tall.|Född 1968, från Samlingspartiet. Vann presidentvalet i februari 2024. Var statsminister 2014–2015. Han är Finlands andra finlandssvenska president, efter Mannerheim.
+led:Halla Tómasdóttir|Hallå + tomat|"Hallå!" ropar en tomat ur en isländsk gejser och skjuts rakt upp i luften.|Född 1968. President sedan 1 augusti 2024. Landets andra kvinnliga president, efter Vigdís Finnbogadóttir. Var med och grundade universitetet i Reykjavik.
+led:Friedrich Merz|Mercedes utan slut|En Mercedes kapad på mitten kör in i en jättelik ölsejdel. Kvar finns bara "Merz".|Kristdemokrat (CDU), född 1955. Förbundskansler sedan 6 maj 2025. Jurist och tidigare företagsledare. Var oppositionsledare 2000–2002, tills Angela Merkel tog över.
+led:Emmanuel Macron|Makron|Eiffeltornet är byggt av rosa makroner. Du tar en tugga längst ner och tornet börjar luta.|Född 1977 i Amiens. President sedan 2017, omvald 2022. Var tidigare ekonomiminister. Som fransk president är han också furste av Andorra.
+led:Andy Burnham|And + bränd skinka|En and serverar bränd skinka till teet på Downing Street. Brandlarmet tjuter.|Labourpolitiker, född 1970 i Liverpool. Premiärminister sedan 20 juli 2026. Var borgmästare för Greater Manchester 2017–2026.
+led:Pedro Sánchez|Sand|En tjur sparkar upp sand i ansiktet på dig. Det knastrar mellan tänderna.|Socialist (PSOE), född 1972. Premiärminister sedan 2018. PSOE förlorade valet i november 2026 och han har sagt att han avgår, men sitter kvar tills en efterträdare tillträder.
+led:Giorgia Meloni|Melon|En melon landar mitt på din pizza och tomatsåsen stänker över hela Colosseum.|Född 1977 i Rom. Premiärminister sedan oktober 2022, landets första kvinna på posten. Leder det högernationalistiska partiet Italiens bröder.
+led:Rob Jetten|Jetplan|Ett jetplan landar bland tulpanerna. Piloten kliver ut i träskor.|Född 1987. Premiärminister sedan februari 2026. Leder partiet Demokraterna 66 och var tidigare klimat- och energiminister.
+led:Donald Tusk|Kalle Anka + tusch|Donald Duck ritar polkagrisränder på Warszawas alla hus med en tuschpenna som gnisslar.|Född 1957 i Gdańsk. Premiärminister 2007–2014 och igen sedan december 2023. Däremellan var han Europeiska rådets ordförande.
+led:Volodymyr Zelenskyj|Sele + ensky|En man i sele svävar över ett gult vetefält mot blå himmel och drar skämt.|Född 1978. President sedan 2019. Jurist, komiker och skådespelare innan han blev politiker.
+led:Mark Carney|Karneval|En karneval drar genom en bank. Alla är utklädda till lönnlöv och kastar mynt.|Född 1965. Premiärminister sedan mars 2025. Ekonom som varit chef för både Kanadas och Storbritanniens centralbank.
+led:Claudia Sheinbaum|Skön bom|En skön bom är gjord av en jättetaco. Du lutar dig mot den och skalet krasar.|Född 1962 i Mexico City. President sedan 1 oktober 2024, landets första kvinna på posten.
+led:Luiz Inácio Lula da Silva|Lullar i silver|En fotboll i silver lullar runt i regnskogen och somnar i en hängmatta.|Född 1945 och tidigare metallarbetare. President 2003–2010 och igen sedan 2023. Omvald i oktober 2026.
+led:Javier Milei|En mil lång|En mil lång biff rullas ut genom Buenos Aires. Folk dansar tango på den.|Ekonom och författare, född 1970 i Buenos Aires. President sedan 10 december 2023, efter att ha besegrat Sergio Massa.
+led:José Antonio Kast|Ett kast|Ett kast med en chilifrukt längs hela Anderna. Den landar i ditt öga.|Advokat och högerpolitiker, född 1966. Vann valet i december 2025 och tillträdde 11 mars 2026. Kom tvåa mot Gabriel Boric 2021.
+led:Abelardo de la Espriella|Espresso|En björn på bakbenen beställer espresso på colombianska bönor. "Dubbel, la espriella!"|Advokat och affärsman, född 1978 i Bogotá. President sedan 2026. Leder ett parti på yttersta högerkanten som han själv grundade.
+led:Xi Jinping|Schy + pingpong|Pingpong på kinesiska muren med schy i stället för boll. Det skvätter vid varje slag.|Född 1953 i Peking. Ledare för kommunistpartiet sedan 2012 och president sedan 2013.
+led:Sanae Takaichi|Tak + itj|Ett tak av sushi rasar ner. "Itj!" ropar du med ris i håret.|Född 1961. Japans första kvinnliga premiärminister, sedan 21 oktober 2025. Leder Liberaldemokratiska partiet.
+led:Lee Jae Myung|Le + jäs + mjung|En deg med kimchi ler, jäser över kanten och säger "mjung".|Född 1963. President sedan 2025. Växte upp fattigt och arbetade i fabrik som barn. Blev senare människorättsadvokat.
+led:Narendra Modi|Modig|En modig man går på lina över Taj Mahal med en kobra som halsduk.|Född 1950 i Gujarat. Premiärminister sedan 26 maj 2014. Ledde före det delstaten Gujarat i tretton år.
+led:Recep Tayyip Erdoğan|Recept + ärtor|Ett recept på ärtsoppa klistras upp på Hagia Sofia. Hela Istanbul luktar ärtor.|Född 1954 i Istanbul. Premiärminister 2003–2014 och president sedan dess. Var borgmästare i Istanbul på 1990-talet.
+led:Cyril Ramaphosa|Ram + påse|Ett lejon i guldram kliver ur tavlan och kryper ner i en påse.|Född 1952 i Soweto. President sedan februari 2018. Ledde gruvarbetarfacket på 1980-talet och fick Olof Palmepriset 1987.
+led:Catherine Connolly|Katt + kon + olja|En katt sitter i en trafikkon fylld med grön olja och spelar irländsk fiol.|Född 1957 i Galway, det nionde av fjorton barn. President sedan 11 november 2025.
+led:Péter Magyar|Magyar = ungrare|Peter Pan äter gulasch ur en gryta där det står "ungrare" på varje köttbit.|Jurist, född 1981. Premiärminister sedan 9 maj 2026. Lämnade Fidesz och utmanade sedan Viktor Orbán. Magyar är det ungerska ordet för ungrare.
+led:Anthony Albanese|Alban|En alban sitter i pungen på en känguru och håller i sig med båda händerna.|Labors partiledare sedan 2019, född 1963. Premiärminister sedan maj 2022. Har irländsk-australisk mamma och italiensk pappa.
+led:William Ruto|Ruta|En giraff trycker näsan mot din bilruta på safari. Hela rutan blir immig.|Född 1966. President sedan 13 september 2022. Var vicepresident 2013–2022.
+led:Abdel Fattah al-Sisi|Sissi|Kejsarinnan Sissi rider på sfinxen i full balklänning. Det blåser sand i kjolen.|Pensionerad militär, född 1954. Ledde kuppen mot Mohamed Morsi 2013 och är president sedan 2014.
+led:Leo XIV|Lejon + ljus (1) + båt (4)|Ett lejon i vit kalott ror en båt över Petersplatsen med ett tänt ljus i tassen. 1 är ljus och 4 är båt.|Född som Robert Prevost 1955 i Chicago. Påve sedan 8 maj 2025, den förste från Nordamerika. Han arbetade länge i Peru.
+# djur och växter
+3f59543|Kiwifrukt på fårrygg|En luden kiwifrukt får näbb, hoppar upp på ett får och rider iväg.|Kiwin kan inte flyga och är ungefär stor som en höna. Ägget kan väga upp till en femtedel av honans vikt.
+1906b5c|Panda på muren|En panda sitter på kinesiska muren och äter bambu med pinnar. Det knakar i hela dalen.|Lever vilt bara i Kina, i några få bergsområden. Äter nästan enbart bambu, fast den är en björn.
+65cf212|Mata gås|Du ska mata en gås, men en lemur med randig svans snor all maten.|Ringsvanslemuren finns bara på Madagaskar. Honorna bestämmer i gruppen, som kan ha upp till 30 djur.
+8f106d1|Tiger i te|En tiger badar i en indisk tekopp och fräser när du doppar kexet.|Indien har över 3 000 bengaliska tigrar. Tigern är nationaldjur i både Indien och Bangladesh.
+d06c071|Jaguar på cowboyhatt|En Jaguar med cowboyhatt på taket kör rakt in i Amazonas.|Jaguaren är Amerikas största kattdjur och världens tredje största. Den dödar ofta genom att bita rakt genom skallen.
+9857f72|Kommod med tänder|En kommod får ben och tänder och jagar dig över en strand. Lådorna smäller.|Världens största ödla, upp till 3 meter lång. Finns bara på några indonesiska öar, bland annat Komodo och Flores.
+3b511bd|Djävul på känguru|En liten svart djävul skriker i pungen på en känguru som håller för öronen.|Ett köttätande pungdjur, stort som en liten hund. Lever vilt på ön Tasmanien, som hör till Australien.
+772da83|Se där!|"Se där!" ropar alla och pekar på ett träd som växer rakt upp ur flaggan. Det doftar trä.|Libanons nationalsymbol, kan bli 40 meter hög. Fenicierna byggde skepp av cederträ.
+6b999cf|Bå-å-bab upp och ner|Ett träd står på huvudet med rötterna i luften och säger "båbab" med munnen full av jord.|Kallas upp och nedvända trädet. Det finns åtta arter, i Afrika, Australien och på Madagaskar.
+de761d1|Kung i lejonklor|En kung får en blomma stor som ett huvud av ett lejon och nyser i den.|Kungsprotean har störst blomhuvud i sitt släkte. Den överlever bränder tack vare en tjock stam under jorden.
+7ee114a|Galopp|En sköldpadda i galopp, med Darwin fasthållen på skalet. Skägget fladdrar.|Världens största landsköldpadda, upp till 417 kilo. Öarna är uppkallade efter ett spanskt ord för sköldpadda.
+c5d5291|Snö i nudlarna|En leopard halkar på Himalaya och landar i en skål nudlar.|Lever i bergen från Hindukush och Himalaya till Sibirien och Mongoliet, ofta på 3 000 till 4 500 meters höjd.

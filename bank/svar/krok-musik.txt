@@ -1,0 +1,48 @@
+# id eller ton:namn|minnesord|bild
+ton:Bach|Bach = bäck, Tyskland = ölsejdel|En bäck rinner nerför en orgels alla pipor och fyller tusen tyska ölsejdlar. Varje sejdel plingar i sin egen melodi, allihop samtidigt.
+ton:Beethoven|Beethoven = bitvarg, Tyskland = ölsejdel|En bitvarg med vilt hår biter tag i en ölsejdel och slår den i bordet: ba-ba-ba-BAM! Han hör det inte själv.
+ton:Mozart|Mozart = mosar, Österrike = wienerbröd|Ett underbarn i vit peruk mosar wienerbröd mot tangenterna. Smulorna studsar i perfekt takt.
+ton:Brahms|Brahms = bromsar, Tyskland = ölsejdel|En barnvagn full av ölsejdlar rusar utför. Du bromsar, vaggar den mjukt och sejdlarna somnar.
+ton:Chopin|Chopin = shoppa, Polen = polkagris|Någon shoppar en flygel gjord av polkagris. Tangenterna klibbar fast vid fingrarna och det regnar in i butiken.
+ton:Debussy|Debussy = bussen, Frankrike = baguette|Bussen är en enorm baguette. Den kör ljudlöst över vattnet i månsken och lämnar smulor som glittrar.
+ton:Dvořák|Dvořák = dvärg, Tjeckien = check|En dvärg betalar en Amerikabiljett med en check större än han själv. Tåget dundrar iväg innan han hunnit skriva under.
+ton:Fauré|Fauré = får, Frankrike = baguette|Ett får med baguetter som horn skrider högtidligt fram som en påfågel.
+ton:Grieg|Grieg = krig, Norge = brunost|Trollen i berget krigar med brunost. De smyger på tå, springer, och till slut flyger ostarna i ett enda vrål.
+ton:Händel|Händel = handel, Tyskland = ölsejdel|I en handel klirrar en ölsejdel i golvet. Alla kunder ställer sig upp och sjunger Halleluja.
+ton:Holst|Holst = hölster, England = tekopp|En engelsk dam drar en tekopp ur hölstret och skjuter. Ut far Mars, Venus och Jupiter.
+ton:Joplin|Joplin = jobba, USA = cowboyhatt|En pianist i cowboyhatt jobbar i saloonen. Vänsterhanden går rakt, högerhanden snubblar med flit.
+ton:Mendelssohn|Mendelssohn = mandel och son, Tyskland = ölsejdel|En mandel gifter bort sin son. Brudparet marscherar in och skålar i ölsejdlar så att mandelflisorna yr.
+ton:Musorgskij|Musorgskij = mus med sorg, Ryssland = björn|En mus med sorgband går långsamt mellan tavlorna på ett museum. På varje tavla sitter samma ryska björn.
+ton:Pachelbel|Pachelbel = packa bil, Tyskland = ölsejdel|Du packar bilen med åtta ölsejdlar. När du är klar börjar du om, och om igen, i exakt samma ordning.
+ton:Paganini|Paganini = panini, Italien = pizza|Djävulen spelar fiol på en pizza med en rykande panini som stråke. Osten drar trådar som strängar.
+ton:Satie|Satie = satäng, Frankrike = baguette|En baguette i satängpyjamas faller i slow motion ner på ett piano. Pling. Lång tystnad. Pling.
+ton:Schubert|Schubert = skor på Bert, Österrike = wienerbröd|Bert har skor av wienerbröd och står i en bäck. En forell nafsar sönder dem medan han sjunger.
+ton:Sousa|Sousa = susar, USA = cowboyhatt|En marschorkester i cowboyhattar susar förbi. Den sista bär en jättetuba där en flagga sticker upp.
+ton:Strauss d.y.|Strauss = struts, Österrike = wienerbröd|En struts i balklänning valsar längs den blå Donau med ett wienerbröd i näbben: ett-två-tre, ett-två-tre.
+ton:Verdi|Verdi = värd, Italien = pizza|Värden på festen balanserar pizza och champagne, slår sig för bröstet och sjunger ut dödsbudet som en opera.
+ton:Vivaldi|Vivaldi = viva!, Italien = pizza|"Viva!" skriker violinisten och skär en pizza i fyra bitar: snö, blommor, sol och höstlöv.
+ton:Liszt|Liszt = lista, Ungern = gulasch|Pianisten doppar tio fingrar i brännhet gulasch och springer över tangenterna. Fansen står på en lång lista för att få svimma.
+ton:Rimskij-Korsakov|Rimskij = rimma, Korsakov = korsa, Ryssland = björn|En humla rimmar högt medan den korsar vägen, jagad av en rysk björn. Den surrar fortare och fortare.
+ton:Tjajkovskij|Tjajkovskij = tjaj, Ryssland = björn|En björn i balettkjol dansar på tå runt en rykande kopp tjaj och knäcker nötter i takt.
+ton:Albéniz|Albéniz = albino, Spanien = tjur|En albinotjur stampar i sanden medan någon spelar gitarr på hornen.
+ton:Rachmaninov|Rachmaninov = rakmaskin, Ryssland = björn|En jättelik björn med en rakmaskin i vardera handen rakar ett piano. Tunga ackord faller som pälstussar.
+69b6972|Leipzig = läppstift, Bach = bäck|En bäck av läppstift rinner ur orgeln och färgar hela kyrkan i Leipzig röd.
+a84f936|Bach = bäck, barock = bar på en rock|Bäcken forsar in i en bar som är inredd inuti en jättelik, överdrivet dekorerad rock.
+da23751|Bonn = bonvax, Beethoven = bitvarg|Bitvargen halkar på nybonat golv, landar på ryggen och dunkar: ba-ba-ba-BONN.
+e612f73|Nio symfonier = nio käglor|Beethoven bowlar. Han hör inte klotet, men alla nio käglorna faller och sjunger "Ode till glädjen".
+49f486e|Salzburg = saltborg|Lilla Mozart bor i en borg av salt. Han slickar på väggen, grimaserar och skriver en melodi om det.
+f0a60b6|35 = halva 70|Mozarts livstårta är skuren mitt itu. Bara halva 70-årstårtan hann ätas, och notpappret bredvid är halvskrivet.
+ffd206a|Chopin = shoppa, Polen = polkagris|Någon shoppar en flygel gjord av polkagris. Tangenterna klibbar fast vid fingrarna och det regnar in i butiken.
+6332e7c|Liszt = lista, Ungern = gulasch|Pianisten doppar tio fingrar i brännhet gulasch och springer över tangenterna. Fansen står på en lång lista för att få svimma.
+f934f76|Dvořák = dvärg, Böhmen = böna|En dvärg klättrar upp på en jätteböna i sin trädgård i Böhmen och ser Amerika där uppifrån.
+715632d|Grieg = krig, Peer Gynt = päron|I bergakungens sal kastar trollen päron på Grieg. Ett päron ropar: "Jag heter Peer!"
+b780e56|Svan, törne, nöt|En svan sätter sig på en törnros, skriker till och tappar en nöt i en kopp tjaj. Tre saker, tre baletter.
+75099b6|Vivaldi = viva!, Venedig = gondol|Violinisten står i en gondol och ropar "Viva!" så högt att den gungar och fiolen flyger i kanalen.
+8349261|Aida = "aj, då!", Verdi = värd|Värden snubblar över en pyramid under festen. "Aj, då!" sjunger han, och kören svarar.
+7aea68c|Puccini = puck, Butterfly = fjäril, Tosca = toscakaka|En hockeypuck träffar en toscakaka. Ut flyger en fjäril med mandelspån på vingarna.
+680f9b4|Händel = handel, Messias = mässing|I handeln säljs bara mässingstrumpeter. När någon blåser i en ställer sig alla upp: Halleluja!
+2193a6c|Satie = satäng, Frankrike = baguette|En baguette i satängpyjamas faller i slow motion ner på ett piano. Pling. Lång tystnad. Pling.
+04b784e|Sibelius = sibirisk vind, Finlandia = Finland|En isande sibirisk vind blåser mot Finlands karta. Kartan reser sig, tar ton och blåser tillbaka.
+912f4c7|Clara = klar, Schumann = skoman|Skomannen Robert putsar skor. Klar! ropar Clara, sätter på sig dem och springer ut på konsertscenen.
+0c079ed|Ragtime = trasa och tid, Joplin = jobba|Joplin jobbar med en trasa och torkar pianot i otakt. Varje drag råkar bli en hit.
+769ef27|Holst = hölster|En engelsk dam drar en tekopp ur hölstret och skjuter. Ut far Mars, Venus och Jupiter.

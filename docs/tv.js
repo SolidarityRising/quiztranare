@@ -95,7 +95,7 @@ Q.tv = function () {
   }
   function hook(q) { return Q.hooks[q.id] || q.h; }
   function krok(q) {
-    var h = hook(q); return el('div', { class: 'krok' }, [el('h2', {}, Q.hooks[q.id] ? 'Er egen minneskrok' : 'Minneskrok'), el('p', {}, h || (q.m && q.m.xy ? 'Vad ser platsen ut att ligga på för kroppsdel eller föremål? Hitta på en knasig bild ihop och skriv in den i mobilen.' : 'Vad låter namnet som? Ta det första ni tänker på, gör det till en knasig bild och skriv in den i mobilen.')), h ? el('small', {}, 'Blunda i tre sekunder och se bilden framför er.') : null]);
+    var h = hook(q); return el('div', { class: 'krok' }, [el('h2', {}, Q.hooks[q.id] ? 'Er egen minneskrok' : 'Minneskrok'), !Q.hooks[q.id] && q.hw ? el('strong', {}, q.hw) : null, el('p', {}, h || (q.m && q.m.xy ? 'Vad ser platsen ut att ligga på för kroppsdel eller föremål? Hitta på en knasig bild ihop och skriv in den i mobilen.' : 'Vad låter namnet som? Ta det första ni tänker på, gör det till en knasig bild och skriv in den i mobilen.')), h ? el('small', {}, 'Blunda i tre sekunder och se bilden framför er.') : null]);
   }
   function draw() {
     var q = cur && cur.q, col = q ? Q.CATS[q.c].c : '';
@@ -110,7 +110,7 @@ Q.tv = function () {
       var md = media(q); Q.show([top(), el('main', { class: md ? 'med' : '' }, [el('div', { class: 'fraga' }, [el('h1', { class: q.q.length > 70 ? 'lang' : '' }, q.q), cur.mode === 'karta' ? el('p', { class: 'ing' }, 'Sätt nålen i mobilen.') : cur.mode === 'fritt' ? el('p', { class: 'ing' }, 'Skriv svaret i mobilen.') : el('ol', { class: 'alt' }, cur.o.map(function (o) { return el('li', {}, o); }))]), md ? el('div', { class: 'media' }, md) : null]), el('footer', {}, [el('div', { class: 'spelare' }), btn('Visa svaret', next, 'svag')])], 'tv fr', col); chips(); return;
     }
     if (ph === 'rev') {
-      var m2 = media(q, true); Q.show([top(), el('main', { class: 'med svar' }, [el('div', { class: 'fraga' }, [el('p', { class: 'ing' }, q.q), el('h1', { class: q.a.length > 32 ? 'lang' : '' }, q.a), krok(q), q.f ? el('p', { class: 'fakta' }, q.f) : null, el('p', { class: 'kalla' }, 'Källa: ' + q.src[0])]),
+      var m2 = media(q, true); Q.show([top(), el('main', { class: 'med svar' }, [el('div', { class: 'fraga' }, [el('p', { class: 'ing' }, q.q), el('h1', { class: q.a.length > 32 ? 'lang' : '' }, q.a), krok(q), Q.about(q), el('p', { class: 'kalla' }, (q.s2 ? 'Källor: ' : 'Källa: ') + q.src[0] + (q.s2 ? ', ' + q.s2[0] : ''))]),
         el('div', { class: 'media' }, [m2, el('ul', { class: 'res' + (m2 ? '' : ' ensam') }, Object.keys(res).map(function (p) { var r = res[p]; return el('li', { class: r.ok ? 'ratt' : 'fel' }, [el('b', {}, (r.ok ? '✓ ' : '✗ ') + players[p].n), el('span', {}, r.v == null ? 'inget svar' : cur.mode === 'karta' ? (r.km != null ? (r.km ? r.km + ' km ifrån' : 'mitt i prick') : '') : r.v)]); }))])]), el('footer', {}, [el('span', {}, 'Säg svaret högt innan ni går vidare.'), btn(i + 1 < set.length ? 'Nästa fråga' : 'Till repetitionen', next, 'svag')])], 'tv fr', col); return;
     }
     if (ph === 'palace') {
@@ -118,7 +118,7 @@ Q.tv = function () {
     }
     if (ph === 'recall') {
       var r = miss[ri], m3 = r.au ? null : media(r, rshow && !!r.m && false) || null; if (r.m) m3 = new Q.Map({ view: r.m.v, target: rshow ? r.m : null });
-      Q.show([el('header', {}, [el('b', {}, 'Testa minnet'), el('span', {}, ROOMS[ri % ROOMS.length]), el('span', { class: 'nr' }, (ri + 1) + ' av ' + miss.length)]), el('main', { class: m3 ? 'med' : '' }, [el('div', { class: 'fraga' }, [el('h1', { class: 'lang' }, r.au ? (r.f || '').replace(/^Stycket är /, 'Vem skrev ').replace(/\.$/, '?') : r.q), rshow ? el('div', { class: 'krok' }, [el('h2', {}, r.a), el('p', {}, hook(r) || '')]) : el('p', { class: 'ing' }, 'Vilken bild stod här? Säg svaret högt tillsammans.')]), m3 ? el('div', { class: 'media' }, m3) : null]), el('footer', {}, [el('span'), btn(rshow ? 'Nästa' : 'Visa svaret', next, 'svag')])], 'tv fr', Q.CATS[r.c].c); return;
+      Q.show([el('header', {}, [el('b', {}, 'Testa minnet'), el('span', {}, ROOMS[ri % ROOMS.length]), el('span', { class: 'nr' }, (ri + 1) + ' av ' + miss.length)]), el('main', { class: m3 ? 'med' : '' }, [el('div', { class: 'fraga' }, [el('h1', { class: 'lang' }, r.au ? (r.f || '').replace(/^Stycket är /, 'Vem skrev ').replace(/\.$/, '?') : r.q), rshow ? el('div', { class: 'krok' }, [el('h2', {}, r.a), !Q.hooks[r.id] && r.hw ? el('strong', {}, r.hw) : null, el('p', {}, hook(r) || '')]) : el('p', { class: 'ing' }, 'Vilken bild stod här? Säg svaret högt tillsammans.')]), m3 ? el('div', { class: 'media' }, m3) : null]), el('footer', {}, [el('span'), btn(rshow ? 'Nästa' : 'Visa svaret', next, 'svag')])], 'tv fr', Q.CATS[r.c].c); return;
     }
     if (ph === 'end') {
       var ps = Object.keys(players).filter(function (p) { return Q.log[p] && Q.log[p].e.length; }).sort(function (a, b) { return (score[b] || 0) - (score[a] || 0); });

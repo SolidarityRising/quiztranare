@@ -81,9 +81,11 @@ Q.phone = function (code, bi) {
     if (r) h.push(el('p', { class: 'dom ' + (r.ok ? 'ratt' : 'fel') }, (r.ok ? '✓ Rätt' : '✗ Fel') + (r.km ? ', ' + r.km + ' km ifrån' : typeof r.v === 'string' && !r.ok ? ', du svarade ' + r.v : r.v == null ? ', inget svar' : '')));
     if (r && st.mode === 'fritt') h.push(el('div', { class: 'filter' }, [btn('Jag hade rätt', function () { send({ t: 'self', i: st.i, ok: true }); }, 'liten' + (r.ok ? ' vald' : '')), btn('Jag hade fel', function () { send({ t: 'self', i: st.i, ok: false }); }, 'liten' + (r.ok ? '' : ' vald'))]));
     h.push(btn('Nästa', function () { cmd('next'); }, 'stor'));
+    var own = Q.hooks[q.id]; if (own || q.h) h.push(el('div', { class: 'krok' }, [el('h2', {}, own ? 'Er egen minneskrok' : 'Minneskrok'), !own && q.hw ? el('strong', {}, q.hw) : null, el('p', {}, own || q.h)]));
+    h.push(Q.about(q));
     var t = el('textarea', { id: 'krok', rows: 3, maxlength: 240, 'aria-label': 'Egen minneskrok', placeholder: 'Det första du tänker på, gärna knasigt' }); t.value = Q.hooks[q.id] || '';
     h.push(el('details', { open: !q.h && !Q.hooks[q.id] }, [el('summary', {}, 'Skriv en egen minneskrok'), t, btn('Spara kroken', function () { t.blur(); send({ t: 'hook', q: q.id, h: t.value.trim() }); note('Sparat. Den visas nästa gång också.'); }, 'liten')]));
-    h.push(el('p', { class: 'kalla' }, ['Källa: ', el('a', { href: q.src[1], target: '_blank', rel: 'noopener' }, q.src[0])])); Q.show(h, 'mob', col);
+    h.push(el('p', { class: 'kalla' }, ['Källa: ', el('a', { href: q.src[1], target: '_blank', rel: 'noopener' }, q.src[0]), q.s2 ? ' och ' : null, q.s2 ? el('a', { href: q.s2[1], target: '_blank', rel: 'noopener' }, q.s2[0]) : null])); Q.show(h, 'mob', col);
   }
   function backup() {
     var f = el('input', { type: 'file', accept: '.json,application/json', id: 'fil', on: { change: function () { var r = new FileReader(); r.onload = function () { try { var n = Q.importText(r.result); note(n + ' svar lades till.'); hi(); drawn = ''; draw(); } catch (e) { note('Filen är ingen säkerhetskopia från Quiztränaren.'); } }; if (f.files[0]) r.readAsText(f.files[0]); } } });

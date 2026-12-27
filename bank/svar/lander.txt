@@ -1,0 +1,198 @@
+# landskod|värt att veta (läggs efter läge, språk och valuta, som byggs från landsdata)
+AF|Bamiyans jättelika buddhastatyer sprängdes av talibanerna 2001.
+AO|Blev självständigt från Portugal 1975. Lever till stor del på olja och diamanter.
+AL|Landet heter Shqipëria på albanska. Moder Teresa kom från en albansk familj.
+AD|Styrs av två furstar: Frankrikes president och en spansk biskop.
+AE|Sju emirat i förbund sedan 1971. I Dubai står Burj Khalifa, världens högsta byggnad.
+AR|Tangons, Maradonas och Messis land. Aconcagua är Amerikas högsta berg.
+AM|Blev omkring år 301 det första landet med kristendom som statsreligion.
+AG|Ön Antigua sägs ha 365 stränder, en för varje dag på året.
+AU|Aboriginer har levt här i minst 50 000 år. Canberra valdes som kompromiss mellan Sydney och Melbourne.
+AT|Mozarts, Freuds och Schuberts land. Var länge kärnan i det habsburgska riket.
+AZ|Kallas eldens land, för gas som brinner ur marken. Baku ligger vid Kaspiska havet.
+BI|Gitega är politisk huvudstad sedan 2019. Bujumbura är störst.
+BE|EU och Nato har högkvarter i Bryssel. Tintin och saxofonen kommer härifrån.
+BJ|Här låg kungariket Dahomey, känt för sin armé av kvinnliga krigare. Voodoo är erkänd religion.
+BF|Namnet betyder ungefär de hederliga människornas land och gavs av Thomas Sankara 1984.
+BD|Blev självständigt från Pakistan 1971. Ett av världens mest tättbefolkade länder.
+BG|Det kyrilliska alfabetet spreds härifrån på 900-talet. En stor del av världens rosenolja görs här.
+BH|En ögrupp i Persiska viken. Det var tidigt med olja i området, 1932.
+BS|Columbus steg i land här 1492. Landet består av omkring 700 öar.
+BA|Bron i Mostar sprängdes 1993 och byggdes upp igen. Sarajevo belägrades 1992–1996.
+BY|Var en del av Sovjet till 1991. Aljaksandr Lukasjenka har styrt sedan 1994.
+BZ|Hette Brittiska Honduras. Här finns det näst största barriärrevet och Stora blå hålet.
+BO|Uppkallat efter Simón Bolívar. Salar de Uyuni är världens största saltslätt.
+BR|Sydamerikas största land. Brasília byggdes på 1950-talet, ritad av Oscar Niemeyer, som ersättare för Rio.
+BB|Rihannas hemland. Blev republik 2021 efter att ha haft brittisk drottning.
+BN|En sultan styr detta oljerika land på Borneo.
+BT|Mäter bruttonationallycka i stället för bara ekonomi. Mer än hälften av landet är skog.
+BW|Okavangodeltat är en flod som försvinner i öknen. Här finns flest elefanter i världen.
+CF|Ligger nästan mitt i Afrika och saknar kust. Jean-Bédel Bokassa krönte sig till kejsare 1977.
+CA|Världens näst största land till ytan och det med flest sjöar.
+CH|Neutralt sedan 1815. Gick med i FN först 2002. Röda Korset grundades i Genève.
+CL|Över 4 000 kilometer långt men sällan bredare än 200. Påskön hör hit.
+CN|Kinesiska muren är över 2 000 mil lång om alla delar räknas. Papper, kompass och krut uppfanns här.
+CI|Världens största producent av kakao. Abidjan är störst, men Yamoussoukro är huvudstad sedan 1983.
+CM|Kallas Afrika i miniatyr för sin varierade natur. Fotbollslaget heter De otämjda lejonen.
+CD|Afrikas näst största land. Hette Zaire 1971–1997 under diktatorn Mobutu.
+CG|Brazzaville och Kinshasa ligger på var sin sida om samma flod.
+CO|Shakiras och Gabriel García Márquez hemland. Det enda landet i Sydamerika med kust mot både Stilla havet och Karibiska havet.
+KM|En ögrupp mellan Moçambique och Madagaskar. Grannön Mayotte valde att förbli fransk.
+CV|Tio öar utanför Senegal. Sångerskan Cesária Évora kom härifrån.
+CR|Avskaffade sin armé 1948.
+CU|Revolutionen 1959 leddes av Fidel Castro. USA:s handelsblockad har pågått sedan 1960-talet.
+CY|Ön är delad sedan 1974. Nicosia har en gräns rakt genom staden. Afrodite sägs ha fötts här.
+CZ|Skildes fredligt från Slovakien 1993. Här dricks mest öl per person i världen.
+DE|Delat 1949–1990. Folkrikast i EU.
+DJ|Ligger vid porten till Röda havet. Flera stormakter har militärbaser här.
+DM|Kallas naturens ö och ska inte blandas ihop med Dominikanska republiken.
+DK|Grönland och Färöarna hör till kungariket. Dannebrogen brukar kallas världens äldsta flagga i bruk.
+DO|Delar ön Hispaniola med Haiti. Merengue och bachata kommer härifrån.
+DZ|Afrikas största land till ytan. Blev fritt från Frankrike 1962 efter ett långt krig.
+EC|Galápagosöarna hör hit. Quito ligger på 2 850 meters höjd, mycket nära ekvatorn.
+EG|Cheopspyramiden är över 4 500 år gammal och det enda av antikens sju underverk som finns kvar.
+ER|Bröt sig loss från Etiopien 1993. Asmara är känt för sin italienska arkitektur från 1930-talet.
+ES|Fyra officiella språk i olika delar: spanska, katalanska, galiciska och baskiska.
+EE|Skype utvecklades här. Man kan rösta på nätet i riksdagsval sedan 2007.
+ET|Aldrig koloniserat, bara ockuperat av Italien 1936–1941. Kaffet kommer härifrån, liksom fossilet Lucy.
+FI|Omkring 188 000 sjöar. Var en del av Sverige till 1809.
+FJ|Över 300 öar. Rugby med sju spelare gav landets första OS-guld 2016.
+FR|Världens mest besökta land. Franska Guyana i Sydamerika är en del av landet.
+FM|Omkring 600 öar i fyra delstater. På Pohnpei ligger ruinstaden Nan Madol, byggd på rev.
+GA|Nästan nio tiondelar är regnskog. Gorillor och skogselefanter lever här.
+GB|Består av England, Skottland, Wales och Nordirland.
+GE|Vin har gjorts här i omkring 8 000 år. Stalin föddes i staden Gori.
+GH|Första koloni söder om Sahara att bli självständig från britterna, 1957. Kwame Nkrumah ledde landet.
+GN|Sade nej till Frankrike 1958 och blev självständigt direkt. Har enorma fyndigheter av bauxit.
+GM|Afrikas minsta land på fastlandet. En smal remsa längs floden Gambia, nästan helt inuti Senegal.
+GW|Frihetskampen mot Portugal leddes av Amílcar Cabral, som mördades 1973.
+GQ|Det enda landet i Afrika med spanska som officiellt språk.
+GR|Demokratin och de olympiska spelen föddes här. Landet har omkring 6 000 öar.
+GD|Kallas kryddön för sin muskot. USA invaderade 1983.
+GT|Över hälften av invånarna brukar räknas som mayafolk. Tikal är en stor ruinstad i djungeln.
+GY|Det enda landet i Sydamerika med engelska som officiellt språk. Kaieteurfallen är fyra till fem gånger högre än Niagara.
+HN|Copán är en berömd mayastad. Här mördades miljöaktivisten Berta Cáceres.
+HR|Slipsen har fått sitt namn efter kroaterna. Dubrovnik var kuliss i Game of Thrones.
+HT|Den första självständiga staten i Karibien, 1804. En jordbävning 2010 dödade omkring 200 000 människor eller fler.
+HU|Rubiks kub uppfanns här. Upproret 1956 slogs ner av Sovjet.
+ID|Världens fjärde folkrikaste land och det med flest muslimer. Över 17 000 öar.
+IN|Världens folkrikaste land sedan 2023. Schack har sitt ursprung här.
+IE|Potatishungern på 1840-talet dödade omkring en miljon och tvingade ännu fler att utvandra.
+IR|Hette Persien i väst till 1935. Revolutionen 1979 gjorde landet till en islamisk republik.
+IQ|Här låg Mesopotamien, där skriften och de första städerna uppstod.
+IS|Alltinget grundades omkring 930 och brukar kallas världens äldsta parlament. Vigdís Finnbogadóttir valdes 1980 till president.
+IL|Bildades 1948. Landet kallar Jerusalem sin huvudstad, men de flesta länder har sina ambassader i Tel Aviv.
+IT|Enat först 1861. Har flest världsarv i världen. Vatikanen och San Marino ligger inuti landet.
+JM|Reggaens, Bob Marleys och Usain Bolts ö.
+JO|Klippstaden Petra höggs ut av nabatéerna. Döda havet är jordens lägsta landyta.
+JP|Över 14 000 öar. Tokyo är ett av världens största storstadsområden.
+KZ|Världens största land utan havskust. Rymdbasen Bajkonur, där Gagarin sköts upp, ligger här.
+KE|Långdistanslöparnas land. Självständigt från Storbritannien 1963.
+KG|Över nittio procent är berg. Hjältediktet Manas är ett av världens längsta.
+KH|Angkor Wat är världens största religiösa monument. Röda khmererna dödade minst 1,5 miljoner människor 1975–1979.
+KI|Ligger i alla fyra halvklot. Hotas av havet, som stiger.
+KN|Amerikas minsta självständiga land, både till ytan och folkmängden.
+KR|K-pop, Samsung och Parasit. Landet har aldrig slutit fred med Nordkorea, bara vapenvila.
+XK|Utropade självständighet från Serbien 2008. Sverige erkänner landet, men det är inte medlem i FN.
+KW|Ockuperades av Irak 1990, vilket ledde till Gulfkriget.
+LA|Det enda landet utan kust i Sydostasien. Här föll fler bomber per person än någon annanstans, under Vietnamkriget.
+LB|Fenicierna, som spred alfabetet, kom härifrån. Beiruts hamn exploderade 2020.
+LR|Grundades av fria svarta från USA. Ellen Johnson Sirleaf blev 2006 Afrikas första folkvalda kvinnliga president.
+LY|Över nio tiondelar är öken. Muammar Gaddafi styrde i 42 år till 2011.
+LC|Har två Nobelpristagare, bland dem poeten Derek Walcott.
+LI|Ett av två länder i världen som är dubbelt inlåsta: alla grannar saknar också kust.
+LK|Hette Ceylon till 1972. Sirimavo Bandaranaike blev 1960 världens första kvinnliga premiärminister.
+LS|Ligger helt inuti Sydafrika. Hela landet ligger över 1 000 meter.
+LT|Det första av Sovjets länder att förklara sig självständigt, 1990. Var en gång en stormakt med Polen.
+LU|Världens enda storhertigdöme. Kollektivtrafiken är gratis sedan 2020.
+LV|Riga är känt för sina jugendhus. Självständigt 1918 och igen 1991.
+MA|I Fès ligger al-Qarawiyyin, som ibland kallas världens äldsta universitet. Ockuperar större delen av Västsahara.
+MC|Världens näst minsta land. Får plats i Central Park i New York.
+MD|Ett av Europas fattigaste länder. I Mileștii Mici ligger världens största vinkällare. Transnistrien är en utbrytarregion.
+MG|Lemurer finns vilt bara här. Folket härstammar delvis från Sydostasien.
+MV|Världens lägsta land: högsta punkten är drygt två meter över havet.
+MX|Maya och azteker byggde sina riken här. Mexico City ligger ovanpå aztekernas Tenochtitlan.
+MH|USA testade 67 kärnvapen här 1946–1958, bland annat på Bikini, som gav namn åt baddräkten.
+MK|Bytte namn 2019 efter en lång konflikt med Grekland. Moder Teresa föddes i Skopje.
+ML|Timbuktu var ett centrum för lärdom. Kungen Mansa Musa kallas ofta historiens rikaste.
+MT|EU:s minsta land. Stentemplen är äldre än pyramiderna.
+MM|Hette Burma. Tusentals pagoder står i Bagan. Militären tog makten i en kupp 2021.
+ME|Självständigt från Serbien 2006. Namnet betyder svart berg.
+MN|Djingis khan grundade här det största sammanhängande imperiet någonsin. Världens glesast befolkade land.
+MZ|Självständigt från Portugal 1975. Cyklonen Idai drabbade landet hårt 2019.
+MR|Avskaffade slaveriet i lag först 1981, sist i världen. Malmtågen är bland världens längsta.
+MU|Dronten levde bara här och dog ut på 1600-talet.
+MW|Malawisjön har fler arter av fisk än någon annan sjö.
+MY|Petronas tvillingtorn var världens högsta byggnader 1998–2004. Landet ligger både på fastlandet och Borneo.
+NA|Tyskarna begick folkmord på herero och nama 1904–1908. Självständigt från Sydafrika 1990.
+NE|Till största delen Sahara. Ett av världens fattigaste länder trots stora fynd av uran.
+NG|Afrikas folkrikaste land. Filmindustrin kallas Nollywood. Huvudstad var Lagos till 1991.
+NI|Centralamerikas största land. Sandinisterna störtade diktatorn Somoza 1979.
+NL|Ungefär en fjärdedel ligger under havsytan. Regeringen sitter i Haag, fast Amsterdam är huvudstad.
+NO|Skrev sin grundlag 1814. Världens största oljefond ägs av staten.
+NP|Buddha föddes i Lumbini. Åtta av världens tio högsta berg ligger helt eller delvis här.
+NR|Världens minsta republik. Ön grävdes ur för fosfat och har ingen officiell huvudstad.
+NZ|Gav kvinnor rösträtt först i världen, 1893. Edmund Hillary kom härifrån.
+OM|Rökelse har exporterats härifrån i tusentals år. Landet är ett sultanat.
+PK|Bildades 1947. K2, världens näst högsta berg, ligger på gränsen mot Kina.
+PA|Panamakanalen öppnade 1914 och blev landets egen först 1999.
+PE|Inkastaden Machu Picchu och Nazcalinjerna finns här. Potatisen odlades först i Anderna.
+PH|Över 7 000 öar. Uppkallat efter den spanske kungen Filip II.
+PW|Införde världens första hajreservat 2009.
+PG|Över 800 språk talas här, flest i världen.
+PL|Marie Curies, Chopins och Copernicus land. Solidaritet, ledd av Lech Wałęsa, bidrog till kommunismens fall.
+KP|Styrs av familjen Kim sedan 1948.
+PT|Vasco da Gama seglade härifrån till Indien. Fado är landets sorgsna sångstil.
+PY|Förlorade enligt många uppskattningar över hälften av befolkningen i kriget 1864–1870. Itaipú är ett av världens största vattenkraftverk.
+PS|Observatörsstat i FN sedan 2012. Östra Jerusalem anges som huvudstad, och Ramallah är administrativt centrum.
+QA|Höll fotbolls-VM 2022. Tv-kanalen Al Jazeera sänder härifrån.
+RO|Rumänska är ett romanskt språk, släkt med italienska. Diktatorn Ceaușescu störtades 1989.
+RU|Världens största land, med elva tidszoner.
+RW|Har högst andel kvinnor i parlamentet i världen. Bergsgorillor lever i norr.
+SA|Mecka och Medina ligger här. Kvinnor fick köra bil först 2018.
+SD|Har fler pyramider än Egypten. Inbördeskriget sedan 2023 har drivit miljoner på flykt.
+SN|Afrikas västligaste punkt ligger i Dakar. Första presidenten, Léopold Senghor, var poet.
+SG|En stadsstat. Självständig från Malaysia 1965. Tuggummi får inte säljas fritt.
+SB|Slaget vid Guadalcanal 1942–1943 stod här.
+SL|Freetown grundades 1792 för befriade slavar. Ett inbördeskrig pågick 1991–2002.
+SV|Centralamerikas minsta land. Ärkebiskopen Óscar Romero mördades 1980. Bitcoin var laglig valuta från 2021.
+SM|Kallar sig världens äldsta republik, grundad enligt traditionen år 301.
+SO|Afrikas längsta fastlandskust. Somaliland i norr utropade sig som självständigt 1991.
+RS|Nikola Tesla var av serbisk släkt, och Novak Djokovic är född i Belgrad.
+SS|Världens yngsta FN-land, självständigt 2011.
+ST|Afrikas näst minsta land. Var en gång världens största producent av kakao.
+SR|Sydamerikas minsta självständiga land. Över nittio procent är skog.
+SK|Bildades 1993. Bratislava gränsar till både Österrike och Ungern.
+SI|Var först att lämna Jugoslavien, tillsammans med Kroatien, 1991. Sjön Bled och grottorna i Postojna är berömda.
+SE|Inte varit i krig sedan 1814. Gick med i Nato 2024.
+SZ|Hette Swaziland till 2018. Afrikas sista enväldiga kung styr.
+SC|Afrikas minsta land. Här växer coco de mer, världens största frö.
+SY|Damaskus är en av världens äldsta städer. Assadregimen föll i december 2024.
+TD|Tchadsjön har krympt med omkring nio tiondelar sedan 1960-talet.
+TG|En av världens smalaste nationer, omkring 55 kilometer bred vid kusten.
+TH|Det enda landet i Sydostasien som aldrig koloniserades av Europa. Hette Siam till 1939.
+TJ|Över nittio procent är berg. Språket är en variant av persiska.
+TM|Gaskratern Darvaza har brunnit sedan 1970-talet. Större delen är öken.
+TL|Självständigt 2002 efter indonesisk ockupation. Asiens enda land med portugisiska som officiellt språk.
+TO|Stilla havets enda monarki som är självständig. Aldrig formellt koloniserat.
+TT|Steeldrum och limbo kommer härifrån.
+TN|Den arabiska våren började här i december 2010. Antikens Karthago låg utanför Tunis.
+TR|Atatürk grundade republiken 1923. Istanbul ligger på två kontinenter.
+TV|Tjänar pengar på sin domän .tv. Ett av de lägst liggande länderna, hotat av havet.
+TW|Styrs självständigt men räknas av Kina som en provins. Tillverkar de flesta av världens mest avancerade chip.
+TZ|Kilimanjaro är Afrikas högsta berg. Freddie Mercury föddes på Zanzibar.
+UG|Nilens väg norrut börjar vid Victoriasjön. Ungefär hälften av världens bergsgorillor lever här.
+UA|Europas största land som ligger helt i Europa. Ryssland inledde en fullskalig invasion 2022.
+UY|Vann det första fotbolls-VM 1930 på hemmaplan. Presidenten José Mujica gav bort större delen av sin lön.
+US|Köpte Alaska av Ryssland 1867. Huvudstaden ligger i ett eget distrikt, inte i någon delstat.
+UZ|Samarkand och Buchara låg på Sidenvägen. Aralsjön har nästan torkat ut. Dubbelt inlåst, precis som Liechtenstein.
+VA|Världens minsta stat, mindre än en halv kvadratkilometer. Vaktas av schweizergardet.
+VC|Vulkanen La Soufrière fick ett stort utbrott 2021. Pirates of the Caribbean spelades in här.
+VE|Ängelfallen är världens högsta vattenfall, 979 meter. Har världens största kända oljereserver.
+VN|Enades 1976 efter kriget. Världens näst största exportör av kaffe.
+VU|Bungyjumpets föregångare finns här: män kastar sig från torn med lianer om fötterna.
+WS|Bytte sida på datumgränsen 2011 och hoppade över den 30 december. Robert Louis Stevenson ligger begravd här.
+YE|Ett av arabvärldens fattigaste länder, i krig sedan 2014. Hamnen Mocha gav namn åt kaffet.
+ZA|Har tre huvudstäder: Pretoria, Kapstaden och Bloemfontein. Tolv officiella språk, med teckenspråk.
+ZM|Delar Victoriafallen med Zimbabwe. Hette Nordrhodesia till 1964.
+ZW|Hette Sydrhodesia. Great Zimbabwe är en stenstad från medeltiden. Hade extrem inflation 2008.

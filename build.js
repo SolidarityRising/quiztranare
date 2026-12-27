@@ -70,6 +70,46 @@ for(const l of rd('konst.txt')){const[n,w,a,ws,h]=l.split('|');add({id:'kon-'+id
 for(const l of rd('trad.txt')){const[a,w,ws,h]=l.split('|');add({id:'tra-'+id(w),c:'sverige',s:'Träd',q:'Vilket träd är det här?',a,w:ws.split(';').map(x=>x.trim()),h,f:`Vetenskapligt namn: ${T(w)}.`,img:{w:T(w)},src:['Wikipedia: '+T(w),wiki(w)]});}
 for(const l of rd('djur.txt')){const[q,w,a,ws,h]=l.split('|');if(!ok.has(wiki(w))){skipped.push(wiki(w));continue;}add({id:id(q),c:'geografi',s:'Flora och fauna',q,a,w:ws.split(';').map(x=>x.trim()),h,img:{w:T(w)},src:['Wikipedia: '+T(w),wiki(w)]});}
 for(const l of rd('ledare.txt')){const[q,a,ws,h]=l.split('|');add({id:'led-'+id(q),c:'samhalle',s:'Statsledare',q,a,w:ws.split(';').map(x=>x.trim()),h,f:'Uppgiften kontrollerades i december 2026.',src:['Wikipedia: List of current heads of state and government',wiki('List_of_current_heads_of_state_and_government')]});}
+// 6. Minneskrokar och berättelser ur bank/svar ersätter de korta krokarna
+const V=f=>rd('svar/'+f).filter(l=>l[0]!='#').map(l=>l.split('|'));
+const K={};const put=(k,w,b,t)=>{if(!w||!b)throw Error('ofullständig krok '+k);if(K[k])throw Error('dubbel krok '+k);K[k]={w,b,t};};
+for(const f of['religion-aktivism.txt','samhalle-konst-sverige.txt','ovrigt.txt'])for(const[k,w,b,t]of V(f))put(k,w,b,t);
+for(const[k,w,b]of V('krok-musik.txt'))put(k,w,b);
+for(const[k,w,b]of V('krok-huvudstader.txt'))put('hs:'+k,w,b);
+for(const[k,w,b]of V('krok-flaggor.txt'))put('fl:'+k,w,b);
+for(const[k,w,b,t]of V('platser.txt'))put('pl:'+k,w,b,t);
+const OM={};for(const[k,t]of V('om-musik.txt'))OM[k]=t;
+const LT={};for(const[k,t]of V('lander.txt'))LT[k]=t;
+const sprak=new Intl.DisplayNames(['sv'],{type:'language'}),valuta=new Intl.DisplayNames(['sv'],{type:'currency'}),I2=JSON.parse(fs.readFileSync(__dirname+'/sprak.json'));
+const REG={'Northern Europe':'Nordeuropa','Western Europe':'Västeuropa','Southern Europe':'Sydeuropa','Southeast Europe':'sydöstra Europa','Central Europe':'Centraleuropa','Eastern Europe':'Östeuropa','North America':'Nordamerika','Central America':'Centralamerika','South America':'Sydamerika','Caribbean':'Karibien','Northern Africa':'Nordafrika','Western Africa':'Västafrika','Eastern Africa':'Östafrika','Middle Africa':'Centralafrika','Southern Africa':'södra Afrika','Western Asia':'Västasien','Central Asia':'Centralasien','Southern Asia':'Sydasien','Eastern Asia':'Östasien','South-Eastern Asia':'Sydostasien','Australia and New Zealand':'Oceanien','Melanesia':'Melanesien i Stilla havet','Micronesia':'Mikronesien i Stilla havet','Polynesia':'Polynesien i Stilla havet'};
+const och=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' och '+a[a.length-1];
+const by3={};CC.forEach(c=>by3[c.cca3]=c);const svn=c=>(U.find(u=>u.i==c.cca2)||{}).n||c.translations.swe.common;
+function land(i){const c=CC.find(x=>x.cca2==i),r=REG[c.subregion];if(!r)throw Error('region '+c.subregion);
+  const g=c.borders.map(b=>svn(by3[b])).sort((a,b)=>a.localeCompare(b,'sv')),l=Object.keys(c.languages).map(k=>I2[k]||sprak.of(k)).filter((x,j,a)=>x&&x.length>3&&a.indexOf(x)==j),v=Object.keys(c.currencies).map(k=>valuta.of(k));
+  return (c.landlocked?'Saknar kust. ':'')+`Ligger i ${r}${g.length?' och gränsar till '+(g.length>5?g.length+' länder':och(g)):''}.`+(l.length?' Språk: '+(l.length>4?l.length+' stycken':och(l))+'.':'')+(LT[i]?' '+LT[i]:'');}
+const WT=JSON.parse(fs.readFileSync(__dirname+'/bank/svar/uppslag.json'));
+const used=new Set(),hit=k=>{if(K[k])used.add(k);return K[k];};const kn={};for(const k in TS)kn['ton-'+id(k)]=k,kn['ton-'+id(TS[k].n)]=k;
+for(const q of Q){const p=q.id.slice(0,3),r=q.id[3]=='-'?q.id.slice(4):'';let k,t;
+  if(['cap','rev','kap'].includes(p)&&r){k=hit('hs:'+r);t=land(r);}
+  else if(p=='fla'&&r){k=hit('fl:'+r);t=land(r);}
+  else if(['kar','mar'].includes(p)&&r)k=hit('pl:'+q.a);
+  else if(['lan','lam'].includes(p)&&r)k=hit('lan:'+q.a);
+  else if(p=='blo'&&r||p=='dju'&&r){const n=LN.find(n=>id(n)==r);k=hit(p+':'+n);t=(K['lan:'+n]||{}).t;t=t&&n+': '+t;}
+  else if(p=='sta'&&r){k=hit('sta:'+q.a);}
+  else if(p=='stl'&&r){const n=Object.keys(tg.city).find(n=>id(n)==r),s=K['sta:'+n],l=hit('lan:'+q.a);k=l&&{w:l.w,b:l.b,t:n+': '+s.t};}
+  else if(p=='ton'&&r||p=='mus'&&r){const key=p=='ton'?kn[q.id]:kn[q.n];k=hit('ton:'+key);t=OM[decodeURIComponent(TS[key].w).replace(/_/g,' ')];}
+  else if(p=='kon'&&r)k=hit('kon:'+(q.f.match(/^Verket heter (.*)\.$/)||[])[1]);
+  else if(p=='tra'&&r)k=hit('tra:'+q.a);
+  else if(p=='led'&&r)k=hit('led:'+q.a);
+  else{k=hit(q.id);t=OM[decodeURIComponent(q.src[1].split('/wiki/')[1]||'').replace(/_/g,' ')];}
+  if(!k){console.log('SAKNAR KROK',q.id,q.q,q.a);continue;}
+  q.hw=k.w;q.h=k.b;q.t=k.t||t;if(!q.t)console.log('SAKNAR BERÄTTELSE',q.id,q.q,q.a);
+  // Berättelsen bygger på Wikipedia. Är frågans egen källa en annan får den en egen länk.
+  const om=['cap','rev','kap','fla'].includes(p)&&r?svn(CC.find(c=>c.cca2==r.slice(0,2))):p=='stl'&&r?Object.keys(tg.city).find(n=>id(n)==r):['kar','mar','lan','lam','sta'].includes(p)&&r?q.a:['blo','dju'].includes(p)&&r&&LN.find(n=>id(n)==r);
+  const namn=p=='led'&&r?q.a:om,u=WT[q.id]||WT[namn]||(namn&&'sv:'+namn);
+  if(u)q.s2=['Wikipedia: '+u.slice(3),'https://'+u.slice(0,2)+'.wikipedia.org/wiki/'+encodeURIComponent(u.slice(3).replace(/ /g,'_'))];
+  if(!(/^(mus|kon|tra)/.test(p)&&r))delete q.f;}
+for(const k in K)if(!used.has(k)&&!/^sta:/.test(k))console.log('OANVÄND',k);
 geo.T=tg.T;fs.writeFileSync(S+'karta.json',JSON.stringify(geo));
 fs.writeFileSync(S+'fragor.json','[\n'+Q.map(q=>JSON.stringify(q)).join(',\n')+'\n]\n');
 const cnt={};Q.forEach(q=>{cnt[q.c]=cnt[q.c]||{};cnt[q.c][q.s]=(cnt[q.c][q.s]||0)+1;});console.log(Q.length,cnt);console.log('utan krok',Q.filter(q=>!q.h).length);
