@@ -1,0 +1,54 @@
+JP|En röd sol går upp i ett vitt rum.
+CA|Ett lönnlöv faller i ett glas saft.
+CH|Ett vitt plåster på ett rött sår. Flaggan är kvadratisk.
+NP|Två bergstoppar på varandra: den enda nationsflaggan som inte är fyrkantig.
+BR|En stjärnhimmel i en blå boll på en gul ruter i djungeln.
+KE|En masaisköld med två spjut.
+LB|En grön ceder mellan två röda band.
+BT|En vit drake kramar en diagonal.
+LK|Ett lejon med svärd i en gul ram.
+CY|En kopparfärgad ö på en vit tallrik med två olivkvistar.
+XK|En gul karta på blått med sex stjärnor.
+KR|Yin och yang mitt i, med streckkoder i hörnen.
+BD|Japans sol har flyttat ut på en grön äng och glidit lite åt vänster.
+GR|Blåvita vågor och ett kors i skeppets hörn.
+IL|En bönesjal med stjärna.
+TR|En måne och en stjärna i en röd natt.
+PK|Samma måne, men i grönt, med en vit stolpe för minoriteterna.
+AR|Himlens blå runt en sol med ansikte.
+UY|Samma sol har flyttat upp i hörnet, till ränder.
+ZA|Ett liggande Y där två vägar blir en.
+JM|Ett guldkors på svart och grönt. Ingen annan flagga saknar rött, vitt och blått på det viset.
+UA|Blå himmel över gult vetefält.
+SE|Solen lägger ett kors över en blå sjö.
+NO|Danmarks flagga med ett blått kors av fjord inuti.
+IS|Norge baklänges: blå is med röd lava i mitten.
+FI|Blå sjöar i vit snö.
+DK|Föll från himlen, säger sagan. Rött och vitt, utan krångel.
+PL|Vit snö på röd borsjtj.
+ID|Polen upp och ner: rött över vitt.
+IE|Grönt, vitt, orange. Grönt först, som en klöver vid stången.
+CI|Irlands spegelbild: orange först, för elefanten springer åt andra hållet.
+IT|Basilika, mozzarella, tomat.
+FR|Blått, vitt, rött på högkant som tre baguetter.
+NL|Rött, vitt, blått på rygg: fransk flagga som lagt sig i ett platt land.
+DE|Svart kol, röd glöd, gult guld.
+BE|Tyskland på högkant: svart, gult, rött som choklad, våffla, öl.
+RO|Blått, gult, rött: Draculas slott, månen, blodet.
+VN|En gul stjärna på röd duk.
+CN|En stor stjärna och fyra småstjärnor som lyssnar.
+IN|Ett spinnhjul, ett blått, i mitten på saffran, vitt och grönt.
+PT|Grönt och rött med en jordglobsställning för sjöfarare.
+MX|Italien, men en örn äter en orm i mitten.
+KH|Ett tempel mitt på flaggan: Angkor Vat.
+AL|En svart örn med två huvuden på rött.
+MK|En sol som skjuter gula strålar ut i hörnen.
+AU|Union Jack och Södra korset, med vita stjärnor.
+NZ|Som Australien men stjärnorna är röda, som kiwins ögon i mörkret.
+CL|Som Texas: en stjärna, vitt och rött. Snö, himmel och blod.
+CU|En vit stjärna i en röd triangel med blå ränder.
+PS|Röd triangel med svart, vitt och grönt.
+JO|Som Palestinas flagga men med en vit stjärna i triangeln.
+ER|En röd kil med gul olivkvist in i grönt och blått.
+MZ|En kalasjnikov på flaggan.
+UG|En krontrana i mitten av svarta, gula, röda ränder.

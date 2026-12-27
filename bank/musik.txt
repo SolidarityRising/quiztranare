@@ -1,0 +1,51 @@
+cellosvit|Bach|Cellosvit nr 1, preludiet
+toccata|Bach|Toccata och fuga i d-moll
+air|Bach|Air ur orkestersvit nr 3
+prel1|Bach|Preludium i C-dur ur Das wohltemperierte Klavier
+elise|Beethoven|Für Elise
+manskens|Beethoven|Månskenssonaten, första satsen
+patet|Beethoven|Pathétiquesonaten, andra satsen
+femman|Beethoven|Symfoni nr 5, "Ödessymfonin"
+sjuan|Beethoven|Symfoni nr 7, andra satsen
+ode|Beethoven|"Till glädjen" ur symfoni nr 9
+turk|Mozart|Rondo alla turca
+nacht|Mozart|Eine kleine Nachtmusik
+k545|Mozart|Pianosonat nr 16 i C-dur
+sym25|Mozart|Symfoni nr 25 i g-moll
+diesirae|Mozart|Dies irae ur Requiem
+wiegen|Brahms|Vaggvisan "Wiegenlied"
+noct92|Chopin|Nocturne op. 9 nr 2
+fantimp|Chopin|Fantaisie-Impromptu
+regn|Chopin|"Regndroppspreludiet"
+revol|Chopin|Revolutionsetyden
+clair|Debussy|Clair de lune
+nyavar|Dvořák|Symfoni nr 9 "Från nya världen", finalen
+pavane|Fauré|Pavane
+aase|Grieg|Åses död ur Peer Gynt
+anitra|Grieg|Anitras dans ur Peer Gynt
+dovre|Grieg|I bergakungens sal ur Peer Gynt
+trold|Grieg|Bröllopsdag på Troldhaugen
+halle|Händel|Hallelujakören ur Messias
+holst|Holst|Temat ur Jupiter i Planeterna
+enter|Joplin|The Entertainer
+brollop|Mendelssohn|Bröllopsmarschen ur En midsommarnattsdröm
+tavlor|Musorgskij|Promenaden ur Tavlor på en utställning
+kahla|Musorgskij|En natt på blåsiga berget
+kanon|Pachelbel|Kanon i D-dur
+pag24|Paganini|Capris nr 24
+gym1|Satie|Gymnopédie nr 1
+gnoss1|Satie|Gnossienne nr 1
+avem|Schubert|Ave Maria
+forell|Schubert|Forellen
+stars|Sousa|The Stars and Stripes Forever
+liberty|Sousa|The Liberty Bell
+donau|Strauss d.y.|An der schönen blauen Donau
+brindisi|Verdi|Dryckesvisan "Libiamo" ur La traviata
+vinter|Vivaldi|Vintern ur De fyra årstiderna
+sommar|Vivaldi|Sommaren ur De fyra årstiderna
+campanella|Liszt|La campanella
+ungersk|Liszt|Ungersk rapsodi nr 2
+humla|Rimskij-Korsakov|Humlans flykt
+notknap|Tjajkovskij|Marschen ur Nötknäpparen
+asturias|Albéniz|Asturias
+rach|Rachmaninov|Preludium i ciss-moll

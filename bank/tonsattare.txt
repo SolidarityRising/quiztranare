@@ -1,0 +1,27 @@
+Bach|Johann Sebastian Bach|Tyskland|Johann_Sebastian_Bach|En bäck (Bach) porlar i jämna, flätade stråk. Hör du flera vattenflöden samtidigt är det Bach.
+Beethoven|Ludwig van Beethoven|Tyskland|Ludwig_van_Beethoven|Hunden Beethoven dunkar på dörren: ba-ba-ba-bam! Starka känslor och tvära kast.
+Mozart|Wolfgang Amadeus Mozart|Österrike|Wolfgang_Amadeus_Mozart|En chokladkula rullar lätt och elegant över tangenterna.
+Brahms|Johannes Brahms|Tyskland|Johannes_Brahms|En bram (Brahms) stol gungar ett barn till sömns.
+Chopin|Frédéric Chopin|Polen|Fr%C3%A9d%C3%A9ric_Chopin|Du shoppar (Chopin) ett ensamt piano i regn. Nästan allt han skrev är för piano.
+Debussy|Claude Debussy|Frankrike|Claude_Debussy|En buss (De-bussy) glider ljudlöst genom månsken och dimma.
+Dvořák|Antonín Dvořák|Tjeckien|Anton%C3%ADn_Dvo%C5%99%C3%A1k|En dvärg (Dvořák) på tåg genom Amerika, lokets hjul dunkar fram finalen.
+Fauré|Gabriel Fauré|Frankrike|Gabriel_Faur%C3%A9|En fåra (Fauré) i sanden där en påfågel skrider fram.
+Grieg|Edvard Grieg|Norge|Edvard_Grieg|En grej (Grieg) med horn och svans smyger allt fortare i ett norskt berg.
+Händel|Georg Friedrich Händel|Tyskland|George_Frideric_Handel|En händelse (Händel) så stor att alla reser sig och ropar halleluja.
+Holst|Gustav Holst|England|Gustav_Holst|En pistol i hölster (Holst) skjuter upp Jupiter på himlen.
+Joplin|Scott Joplin|USA|Scott_Joplin|Någon joggar (Joplin) ryckigt över ett salongspiano.
+Mendelssohn|Felix Mendelssohn|Tyskland|Felix_Mendelssohn|En man och hans son (Mendels-sohn) gifter sig samma dag.
+Musorgskij|Modest Musorgskij|Ryssland|Modest_Mussorgsky|En mus och en orgie (Mus-orgskij) på ett museum mitt i natten.
+Pachelbel|Johann Pachelbel|Tyskland|Johann_Pachelbel|Du packar bälgen (Pachel-bel): samma åtta saker om och om igen, i kanon.
+Paganini|Niccolò Paganini|Italien|Niccol%C3%B2_Paganini|En panini spelar fiol så snabbt att osten smälter.
+Satie|Erik Satie|Frankrike|Erik_Satie|Mjuk satin (Satie) faller långsamt till golvet.
+Schubert|Franz Schubert|Österrike|Franz_Schubert|En forell i en skokartong (Schu) sjunger för Bert.
+Sousa|John Philip Sousa|USA|John_Philip_Sousa|En sousafon (Sousa) marscherar förbi med flaggan i topp.
+Strauss d.y.|Johann Strauss d.y.|Österrike|Johann_Strauss_II|En struts (Strauss) valsar längs Donau.
+Verdi|Giuseppe Verdi|Italien|Giuseppe_Verdi|Ett värdefullt (Verdi) glas höjs: skål i operan!
+Vivaldi|Antonio Vivaldi|Italien|Antonio_Vivaldi|"Viva!" ropar fiolerna i alla fyra årstider.
+Liszt|Franz Liszt|Ungern|Franz_Liszt|En list (Liszt) så lång att bara den med tolv fingrar hinner läsa den.
+Rimskij-Korsakov|Nikolaj Rimskij-Korsakov|Ryssland|Nikolai_Rimsky-Korsakov|En humla rimmar (Rimskij) på korsaren (Korsakov) hela vägen.
+Tjajkovskij|Pjotr Tjajkovskij|Ryssland|Pyotr_Ilyich_Tchaikovsky|En kopp tjaj skakar i takt när nötknäpparna marscherar.
+Albéniz|Isaac Albéniz|Spanien|Isaac_Alb%C3%A9niz|En albino-tjur (Albéniz) stampar till en gitarr.
+Rachmaninov|Sergej Rachmaninov|Ryssland|Sergei_Rachmaninoff|En man med jättehänder rakar (Rach) en maning ur tre dova klockslag.

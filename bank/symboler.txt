@@ -1,0 +1,25 @@
+Bohuslän|Vildkaprifol|Knubbsäl|Kaprifolen klättrar uppför en sjöbod.|En knubbig säl steker sig på en klippa i Smögen.
+Dalsland|Förgätmigej|Korp|Glöm inte Dalsland! Det är därför blomman heter så.|En korp flyger ut ur en mörk liten dal.
+Gotland|Murgröna|Igelkott|Murgrönan klättrar över hela Visby ringmur.|En igelkott rullar längs ringmuren. Fåret står bredvid, förolämpat.
+Gästrikland|Liljekonvalj|Tjäder|Gästen kommer med liljekonvaljer i handen.|Gästen vid dörren är en tjäder som vill spela.
+Halland|Hårginst|Lax|En hårig gäst (Hår-ginst) står i hallen.|En lax hoppar i Ätran, rakt in i hallen.
+Hälsingland|Lin|Lodjur|Linnedukar vävs i varje hälsingegård.|Ett lodjur hälsar med tassen.
+Jämtland|Brunkulla|Älg|En brun kulla luktar vanilj och simmar med Storsjöodjuret.|En älg jämnar till (Jämt) hornen så att de blir lika höga.
+Lappland|Fjällsippa|Fjällräv|En vit sippa i fjällstövlar står kvar när snön smält.|En fjällräv lappar (Lapp-land) sina vita strumpor.
+Norrbotten|Åkerbär|Lavskrika|En åker full av bär under midnattssolen.|En skrika ropar allra längst norrut.
+Närke|Gullviva|Hasselmus|Någon nära och kär får en gullviva.|En hasselmus sover nära (Närke) dig, i fickan.
+Skåne|Prästkrage|Kronhjort|En präst med stor vit krage äter spettekaka.|En hjort med guldkrona skrider över rapsfältet.
+Småland|Linnea|Utter|Carl von Linné kom från Småland. Hans favoritblomma står vid grinden.|En utter simmar bland glasbitar i Glasriket.
+Södermanland|Vit näckros|Fiskgjuse|En näckros flyter i varje sörmländsk sjö.|En fiskgjuse stjäl näckrosen och en gädda på köpet.
+Uppland|Kungsängslilja|Havsörn|Kungen har sin äng i Uppland, och där växer liljan.|En örn seglar in från havet, upp över land.
+Värmland|Skogsstjärna|Varg|En stjärna lyser i den djupa värmländska skogen.|En varg värmer sig vid skogsstjärnan.
+Västerbotten|Kung Karls spira|Storspov|Kung Karl äter ost med spiran som gaffel.|En storspov petar hål i osten med sin långa näbb.
+Västergötland|Ljung|Trana|Ljungen brinner lila på heden.|Tranorna dansar vid Hornborgasjön.
+Västmanland|Mistel|Rådjur|Två västmanlänningar kysser under misteln.|Ett rådjur i väst (Väst-man) tittar fram.
+Ångermanland|Styvmorsviol|Bäver|Styvmor ångrar sig och ger dig en viol.|En bäver bygger damm av ånger i älven.
+Öland|Ölandssolvända|Näktergal|Blomman har landskapets namn i sitt eget: den vänder sig mot solen.|En näktergal sjunger hela natten ovanpå en väderkvarn.
+Östergötland|Blåklint|Knölsvan|Blåklint i rågen, blått som Vättern.|En knölsvan glider fram på Göta kanal.
+Blekinge||Ekoxe||En oxe av ek med stora käkar i den bleka eklunden.
+Dalarna||Berguv||En uv sitter på en dalahäst och ropar från berget.
+Härjedalen||Björn||En björn härjar (Härje) i dalen.
+Medelpad||Skogshare||En medelstor hare springer med en iPad.

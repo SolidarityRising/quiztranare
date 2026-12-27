@@ -1,0 +1,25 @@
+Skåne|Skon längst ner som Sverige står på.
+Blekinge|Bleka ben i en liten remsa längst ner till höger.
+Öland|En ölburk som rullat ut på högkant i Östersjön.
+Halland|En hall in till Sverige längs västkusten.
+Småland|Små röda stugor, men ett stort landskap i söder.
+Gotland|Gott land för får, längst ut i havet.
+Västergötland|Väst på mellan de två stora sjöarna.
+Östergötland|Öster om Vättern, med ostkaka.
+Bohuslän|En båthus-rad på klipporna mot Norge.
+Dalsland|En liten dal klämd mellan Vänern och Norge.
+Närke|Den som är nära (Närke) allt: mitt i, runt Örebro.
+Södermanland|Södermannen står precis söder om Mälaren.
+Värmland|En varm filt ovanför Vänern.
+Västmanland|Mannen med väst, väster om Uppland.
+Uppland|Upp från Stockholm.
+Gästrikland|En gäst på tröskeln till Norrland.
+Dalarna|En dalahäst i Sveriges midja.
+Hälsingland|Hälsa på vid kusten, strax över gästen.
+Härjedalen|En härjad, liten och hög dal mot Norge.
+Medelpad|En iPad i medelstorlek mitt på kusten, vid Sundsvall.
+Ångermanland|En ångermanländsk ångbåt i Höga kusten.
+Jämtland|Jämnt i mitten finns Sveriges mittpunkt.
+Västerbotten|En ost i Norrlands kustremsa.
+Lappland|Den största lappen på hela kartan.
+Norrbotten|Botten är nådd längst uppe i nordost, vid Finland.

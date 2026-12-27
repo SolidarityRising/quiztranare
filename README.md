@@ -1,0 +1,12 @@
+# Quiztränaren
+
+Quizträning för två eller fler. Tv:n visar frågorna, mobilerna ansluter med QR-kod.
+
+- `docs/` är hela webbplatsen. Den är statisk och kan ligga på till exempel GitHub Pages.
+- `bank/` innehåller frågorna. Format: `# kategori|underkategori|källa|länk` och sedan `fråga|svar|fel; fel; fel|minneskrok|fakta`.
+- `node build.js` bygger `docs/fragor.json`, `docs/karta.json` och flaggorna. Handskrivna frågor tas bara med om källans länk står i `bank/kontrollerat.txt`, det vill säga när fakta är jämförda med källan.
+- `python3 krediter.py <mutopiamapp>` bygger `docs/om.html` med licenser.
+
+Mobilerna och tv:n talar via en öppen MQTT-server. Meddelandena krypteras med rumskoden. Statistiken sparas bara i era egna enheter.
+
+Musikklippen från MAESTRO har licensen CC BY-NC-SA 4.0. Övriga licenser står i `docs/om.html`.

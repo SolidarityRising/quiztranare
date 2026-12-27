@@ -1,0 +1,17 @@
+Tall|Pinus_sylvestris|Gran; Lärk; En|Tallen är solbränd: rödorange bark högst upp. Långa barr två och två, som ett par på promenad.
+Gran|Picea_abies|Tall; Idegran; Lärk|En julgran. Korta barr som sitter ett och ett och kottar som hänger nedåt som julgranskulor.
+Vårtbjörk|Betula_pendula|Asp; Gråal; Sälg|Vit stam och hängande kvistar, som en gråtande zebra.
+Asp|Populus_tremula|Vårtbjörk; Klibbal; Lind|Den darrar som ett asplöv. Runda löv på platta skaft som aldrig är stilla.
+Rönn|Sorbus_aucuparia|Ask; Hägg; Oxel|Röda bär i klasar och fjäderlika blad. Räven sa att de var sura.
+Ek|Quercus_robur|Bok; Alm; Skogslönn|Bladen har mjuka vågor, som en moln-kant, och ollonen har mössa på sig.
+Bok|Fagus_sylvatica|Avenbok; Ek; Lind|Slät grå stam som en elefants ben. I barken ristar man, som i en bok.
+Ask|Fraxinus_excelsior|Rönn; Alm; Skogslönn|Svarta knoppar som sotats i aska, och blad av många småblad.
+Skogslönn|Acer_platanoides|Ek; Ask; Lind|Spetsiga stjärnblad, som på Kanadas flagga, och frön som helikoptrar.
+Lind|Tilia_cordata|Asp; Bok; Alm|Hjärtformade blad: den linda kärleken doftar sött på sommaren.
+Klibbal|Alnus_glutinosa|Gråal; Vårtbjörk; Alm|Bladet saknar spets, som om någon bitit av den, och små svarta kottar klibbar kvar.
+Alm|Ulmus_glabra|Lind; Avenbok; Klibbal|Bladet är snett i basen, som en skjorta som knäppts fel, och strävt som sandpapper.
+Hägg|Prunus_padus|Rönn; Oxel; Sälg|Vita blomklasar hänger som ulltussar mellan hägg och syren.
+En|Juniperus_communis|Idegran; Gran; Tall|En ensam pelare i hagen, stickig, med blå bär till ginen.
+Idegran|Taxus_baccata|Gran; En; Tall|En giftig idé: mjuka mörka barr och röda, urgröpta bär.
+Lärk|Larix_decidua|Tall; Gran; En|En lärka flyger bort varje höst, och barren följer med. Trädet blir gult och kalt.
+Sälg|Salix_caprea|Asp; Hägg; Klibbal|En säl med mjuk päls sitter i knoppen: videkissar på våren.

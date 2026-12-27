@@ -1,0 +1,125 @@
+SE|Stockholm|En stock flyter in mot en holme och blir en hel stad.
+NO|Oslo|Ett oslipat (Oslo) par skidor står lutat mot slottet.
+DK|Köpenhamn|En hamn där du bara får köpa saker: köpen-hamn.
+FI|Helsingfors|En hel sing-kväll i en fors: karaoke i bastun.
+IS|Reykjavik|Röken (reyk) stiger ur viken. Namnet betyder just rökviken.
+EE|Tallinn|En tall växer in genom ringmuren.
+LV|Riga|En rigg (Riga) av svart balsam seglar i Östersjön.
+LT|Vilnius|Du vill nysa (Vil-nius) i en litterär (Litauen) boksal.
+PL|Warszawa|Var är såsen? "Var-så-va!" ropar kocken med pirogen i handen.
+DE|Berlin|En björn (Bär) bär lin över muren: Ber-lin.
+NL|Amsterdam|En hamster (Amster) bygger en damm i en kanal.
+BE|Bryssel|Brysselkål skjuts ut ur en kanon av choklad.
+LU|Luxemburg|Lyx i en liten burk, och på locket står samma namn som på landet.
+FR|Paris|En parisare, äggula och allt, balanserar på Eiffeltornet.
+GB|London|En lunta ("lon-don") dunsar i golvet när Big Ben slår.
+IE|Dublin|En dubblett: du dricker dubbelt (Dub-lin) av allt som är mörkt med skum.
+ES|Madrid|En madrass rids av en tjurfäktare: mad-rid.
+PT|Lissabon|Lisa bonar porten (Portu-gal) tills alla halkar.
+IT|Rom|En flaska rom rinner ut över Colosseum.
+CH|Bern|En björn (Bern) med schweizerkniv. Staden har en björn i vapnet.
+AT|Wien|En wienerbröds-vals i kejsarens balsal.
+CZ|Prag|En prydlig prakt (Prag) med tjeckade checkar på Karlsbron.
+SK|Bratislava|En bra tös (Brati-slava) slår vakt vid slovakiska slottet.
+HU|Budapest|Budet kommer med pest till ett hungrigt land: Buda-pest.
+SI|Ljubljana|Du jublar "lju-bl-jana!" när slovenen kommer sent.
+HR|Zagreb|En sågad räv (Zag-reb) i rutig fotbollströja.
+BA|Sarajevo|Sara jagar Evo runt en bosnisk kaffekanna.
+RS|Belgrad|En serb ringer i bälgen i 40 grader: Bel-grad.
+ME|Podgorica|En podd om en gorilla på ett svart berg (Monte-negro).
+MK|Skopje|En skopa ("skop-je") makedonsk sallad.
+AL|Tirana|En tyrann (Tirana) alldeles naken: Al-banien.
+GR|Aten|Gudinnan Athena äter (Aten) oliver på ett berg.
+BG|Sofia|Sofia bygger en bulgursallad (Bulg-arien) så hög som en kyrka.
+RO|Bukarest|En buk får rast (Buka-rest) efter Draculas romer.
+MD|Chișinău|Kissen nu ("kischi-nau") dricker moldaviskt vin.
+UA|Kyiv|En kyckling Kiev bryter sig fri och flyger under blågul himmel.
+BY|Minsk|Minska (Minsk) kylan i Belarus med en liten filt.
+RU|Moskva|En mås (Mos-kva) kvackar på Röda torget.
+TR|Ankara|Ett ankare slängs mitt på torra land, inte i Istanbul.
+CY|Nicosia|Niko sitter på en cypress: Niko-sia.
+MT|Valletta|En vals i en vallgrav av malt.
+GE|Tbilisi|"Te, bli lycklig!" (T-bil-isi) säger George.
+AM|Jerevan|Jerry väver (Jere-van) på Noaks ark.
+AZ|Baku|Du bakar (Baku) bröd över en oljelåga.
+EG|Kairo|En kajro-t (Kairo) växer upp ur en pyramid.
+LY|Tripoli|En trippel-polis vaktar libyska öknen.
+TN|Tunis|En tunn is (Tun-is) spricker i Sahara.
+DZ|Alger|Alger växer på hela kusten i Algeriet.
+MA|Rabat|Allt på marknaden har rabatt.
+MR|Nouakchott|"Nu ack, shot!" (Nouak-chott) säger den som går vilse i sanden.
+SN|Dakar|En dag är (Da-kar) sen när rallybilen inte dyker upp i Senegal.
+ML|Bamako|En bambuko (Bama-ko) blir målad (Mali).
+NG|Abuja|"Aj, buga!" (A-buja) säger den stora ormen till Nigeria.
+GH|Accra|En ackra(t) guldbit väger tungt i Ghana.
+LR|Monrovia|President Monroe rövar (Mon-rovia) friheten tillbaka.
+ET|Addis Abeba|Addera en bebis: tretton månader i den etiopiska kalendern.
+KE|Nairobi|En robot (Nai-robi) springer maraton.
+UG|Kampala|En kamp på en pall mellan två gorillor.
+RW|Kigali|Kika och gala (Ki-gali) över tusen kullar.
+TZ|Dodoma|Dodon ("dodo-ma") står på Kilimanjaro.
+SO|Mogadishu|En modig diskho (Moga-dishu) på stranden.
+SD|Khartoum|En karta (Khar-toum) där Blå och Vita Nilen möts.
+SS|Juba|En jubelropande (Juba) ny nation.
+CD|Kinshasa|En kines i en schasande dans, klädd i Kinshasas finaste kostym.
+AO|Luanda|En lund med ananas (Lu-anda) i Angola.
+ZM|Lusaka|Du lusar av en sak (Lu-saka) vid Victoriafallen.
+ZW|Harare|En hare (Harare) i ruinerna av Stora Zimbabwe.
+MZ|Maputo|En mapp och en puttekula flyter i Moçambiquekanalen.
+NA|Windhoek|En vindkrok (Wind-hoek) i öknen: hatten blåser av.
+BW|Gaborone|Gabbe ror (Gabo-rone) i Okavangodeltat med diamanter i båten.
+MG|Antananarivo|En annan ananas river (Antan-anari-vo) en lemur.
+IR|Teheran|Te hos en ran: te-he-ran dricks ur små glas.
+IQ|Bagdad|En bagare och hans dadlar: Bag-dad.
+SY|Damaskus|En dam med mask (Dam-askus) i basaren.
+LB|Beirut|En bajsrut… nej, bara en rut (Bei-rut) av cederträ.
+JO|Amman|Amman (barnflickan) badar i Döda havet.
+SA|Riyadh|En riddare (Riyadh) rider på olja.
+YE|Sanaa|"Sann, ah!" säger huset av pepparkaka i Jemen.
+AE|Abu Dhabi|En abborre dabbar (Abu-dhabi) sig i en guldfontän.
+QA|Doha|"Du, ha!" (Doha) skrattar målvakten i Qatar.
+AF|Kabul|En kabel (Kabul) dras över Hindukush.
+PK|Islamabad|Ett bad där islam står i namnet: Islam-abad.
+IN|New Delhi|En ny deli (New Delhi) öppnar med doft av curry.
+NP|Katmandu|En katt, en man och du (Kat-man-du) bestiger Everest.
+BD|Dhaka|Du tackar ("dhaka") för den bengaliska tigern.
+BT|Thimphu|Tim, puh! (Thim-phu) Lyckan mäts i Bhutan.
+LK|Colombo|
+MM|Naypyidaw|"Nej, pyjamas då?" (Nay-pyi-daw) på en tom åttafilig väg.
+TH|Bangkok|En kock slår bang! på woken.
+KH|Phnom Penh|En penna (Penh) på en kulle ritar Angkor Vat.
+LA|Vientiane|"Vi än tjänar" (Vien-tiane) på Mekong.
+VN|Hanoi|En hane säger oj (Han-oi) åt en moped.
+CN|Peking|En pekande king på Kinesiska muren: Pe-king.
+MN|Ulan Bator|En ullan båt (Ulan Bator) seglar på stäppen utan hav.
+KP|Pyongyang|En pingpongboll (Pyong-yang) i en tom paradgata.
+KR|Seoul|Själen (soul, Seoul) i en k-poplåt.
+JP|Tokyo|En tokig jo-jo (Tok-yo) i neonljus.
+PH|Manila|Ett manilakuvert (Manila) skickas mellan sju tusen öar.
+MY|Kuala Lumpur|En koala lufsar (Kuala Lump-ur) mellan två höga torn.
+KZ|Astana|En stäpphäst äter ananas: "A-stana". Namnet betyder huvudstad.
+UZ|Tasjkent|En kasse känd (Tasj-kent) längs Sidenvägen.
+AU|Canberra|En känguru bär en burk (can-berra). Inte Sydney!
+NZ|Wellington|En gummistövel, en wellington, full av kivi.
+FJ|Suva|En suvenir (Suva) från Fiji.
+PG|Port Moresby|En port med mera i sig: Port Mores-by.
+CA|Ottawa|En utter (Otta-wa) med lönnlöv i pälsen. Inte Toronto!
+US|Washington, D.C.|George tvättar (wash) ett ton sedlar.
+MX|Mexico City|Hela landet får plats i stan, och stan heter som landet.
+CU|Havanna|En cigarr på en havande strand: Hav-anna.
+HT|Port-au-Prince|Prinsens port öppnas i Haiti.
+JM|Kingston|Kungens sten (Kings-ton) gungar till reggae.
+GT|Guatemala City|
+CR|San José|Josef surfar i ett land utan armé.
+PA|Panama City|
+CO|Bogotá|Bo går på tå (Bo-go-tá) runt en kaffeplanta.
+VE|Caracas|En karaktär i en kasse: Cara-cas full av olja.
+EC|Quito|Kvitto (Quito) på att du står på ekvatorn.
+PE|Lima|En lime pressas över rå fisk: Lima, Peru.
+BO|Sucre|Socker (sucre) på en lama. Regeringen sitter i La Paz.
+BR|Brasília|En brasa i form av ett flygplan. Inte Rio!
+PY|Asunción|En assistent uncionerar i Paraguay: "Assun-cion".
+UY|Montevideo|"Jag ser ett berg", på video: Monte-video.
+AR|Buenos Aires|God luft ("buenos aires") för tangodansare.
+CL|Santiago|En sandig jagare (Santi-ago) åker längs hela Chile.
+GL|Nuuk|En nuck (Nuuk) isbjörn på inlandsisen.

@@ -1,0 +1,178 @@
+// Delat av tv och mobil. Skrivet för äldre tv-webbläsare: inga async-funktioner, ingen ?. eller spread av objekt.
+var Q = {};
+Q.CATS = {
+  religion: { n: 'Religion', c: '#7a2f4b' }, geografi: { n: 'Geografi', c: '#0f5c63' }, samhalle: { n: 'Samhälle', c: '#9a3f1d' },
+  kultur: { n: 'Kultur', c: '#5b3a8c' }, aktivism: { n: 'Aktivism', c: '#a8233a' }, sverige: { n: 'Sverige', c: '#1c4f91' }
+};
+Q.CK = Object.keys(Q.CATS);
+// Gratis publika MQTT-servrar som vidarebefordrar meddelanden. Allt innehåll krypteras med rumskoden innan det skickas.
+Q.BROKERS = [{ h: 'broker.emqx.io', p: 8084 }, { h: 'broker.hivemq.com', p: 8884 }, { h: 'test.mosquitto.org', p: 8081 }];
+Q.HOUR = 3600e3; Q.DAY = 24 * Q.HOUR;
+// von Essens tumregel: efter några timmar, en dag, en vecka och en månad. Sedan var tredje månad.
+Q.STEPS = [4 * Q.HOUR, Q.DAY, 7 * Q.DAY, 30 * Q.DAY, 90 * Q.DAY];
+
+Q.el = function (tag, attr, kids) {
+  var e = document.createElement(tag); attr = attr || {};
+  for (var k in attr) {
+    if (attr[k] == null || attr[k] === false) continue;
+    if (k === 'on') { for (var ev in attr.on) e.addEventListener(ev, attr.on[ev]); }
+    else if (k === 'html') e.innerHTML = attr[k];
+    else if (k === 'style') e.style.cssText = attr[k];
+    else e.setAttribute(k, attr[k] === true ? '' : attr[k]);
+  }
+  (Array.isArray(kids) ? kids : kids == null ? [] : [kids]).forEach(function (c) {
+    if (c == null || c === false) return; e.appendChild(typeof c === 'object' ? c : document.createTextNode(String(c)));
+  });
+  return e;
+};
+Q.show = function (kids, cls, color) {
+  var a = document.getElementById('app'); a.className = cls || ''; a.innerHTML = '';
+  document.body.style.background = color || '';
+  (Array.isArray(kids) ? kids : [kids]).forEach(function (k) { if (k) a.appendChild(k); });
+  if (/^tv/.test(cls || '')) Q.fit(a);
+};
+// Krymper texten stegvis om den inte får plats på tv:n, som inte går att skrolla.
+Q.fit = function (a) {
+  [].forEach.call(a.querySelectorAll('.fraga,.palats'), function (b) {
+    for (var z = .94; z > .5 && b.scrollHeight > b.clientHeight + 2; z -= .06) [].forEach.call(b.children, function (c) { c.style.zoom = z; });
+  });
+};
+Q.load = function (k, d) { try { var v = JSON.parse(localStorage.getItem('qt.' + k)); return v == null ? d : v; } catch (e) { return d; } };
+Q.save = function (k, v) { try { localStorage.setItem('qt.' + k, JSON.stringify(v)); return true; } catch (e) { return false; } };
+Q.rid = function (n, abc) {
+  abc = abc || 'abcdefghijkmnpqrstuvwxyz23456789'; var r = new Uint8Array(n), s = ''; crypto.getRandomValues(r);
+  for (var i = 0; i < n; i++) s += abc[r[i] % abc.length]; return s;
+};
+Q.shuffle = function (a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
+Q.json = function (u) { return fetch(u).then(function (r) { if (!r.ok) throw Error(u + ' ' + r.status); return r.json(); }); };
+Q.loadBank = function () {
+  if (Q.bank) return Promise.resolve();
+  return Promise.all([Q.json('fragor.json'), Q.json('karta.json')]).then(function (r) {
+    Q.bank = r[0]; Q.geo = r[1]; Q.by = {}; Q.bank.forEach(function (q) { Q.by[q.id] = q; });
+  });
+};
+
+/* ---------- Loggen: {pid:{n:namn, e:[[tid, frågeid, rätt, kategoriindex]]}} ---------- */
+Q.log = Q.load('log', {});
+Q.hooks = Q.load('krokar', {});
+Q.addEvents = function (pid, name, ev) {
+  var p = Q.log[pid] || (Q.log[pid] = { n: name, e: [] }), have = {}, added = 0;
+  if (name) p.n = name;
+  p.e.forEach(function (x) { have[x[0] + x[1]] = 1; });
+  (ev || []).forEach(function (x) { if (Array.isArray(x) && !have[x[0] + x[1]]) { have[x[0] + x[1]] = 1; p.e.push(x); added++; } });
+  if (added) p.e.sort(function (a, b) { return a[0] - b[0]; });
+  Q.save('log', Q.log); return added;
+};
+Q.counts = function () { var o = {}; for (var p in Q.log) o[p] = Q.log[p].e.length; return o; };
+Q.logParts = function () {
+  var out = []; for (var p in Q.log) { var e = Q.log[p].e; for (var i = 0; i === 0 || i < e.length; i += 200) out.push({ pid: p, n: Q.log[p].n, e: e.slice(i, i + 200) }); } return out;
+};
+Q.memory = function (pid) {
+  var m = {}, p = Q.log[pid]; if (!p) return m;
+  p.e.forEach(function (x) { var s = m[x[1]] || (m[x[1]] = { l: 0, t: 0 }); s.l = x[2] ? s.l + 1 : 0; s.t = x[0]; });
+  for (var k in m) m[k].due = m[k].t + Q.STEPS[Math.min(m[k].l, 4)];
+  return m;
+};
+// Väljer frågor: förfallna repetitioner först (högst 60 %), sedan nya, blandade över kategorier och undergrupper.
+Q.choose = function (pids, n, cats, now) {
+  now = now || Date.now(); var mem = pids.map(Q.memory), due = [], fresh = {}, later = [];
+  Q.bank.forEach(function (q) {
+    if (cats.indexOf(q.c) < 0) return;
+    var d = Infinity, unseen = false;
+    mem.forEach(function (m) { if (m[q.id]) d = Math.min(d, m[q.id].due); else unseen = true; });
+    if (d <= now) due.push({ q: q, d: d });
+    else if (d === Infinity) { var c = fresh[q.c] || (fresh[q.c] = {}); (c[q.s] = c[q.s] || []).push(q); }
+    else later.push({ q: q, d: d });
+  });
+  due.sort(function (a, b) { return a.d - b.d; }); later.sort(function (a, b) { return a.d - b.d; });
+  var out = due.slice(0, Math.ceil(n * .6)).map(function (x) { return x.q; }), order = Q.shuffle(cats), guard = 0;
+  while (out.length < n && guard++ < 500) {
+    var c = order[guard % order.length], subs = Object.keys(fresh[c] || {}); if (!subs.length) continue;
+    var s = subs[Math.floor(Math.random() * subs.length)], l = fresh[c][s];
+    // De mest kända länderna kommer före de mindre kända.
+    var easy = l.filter(function (q) { return q.l !== 2; }), pool = easy.length && Math.random() < .9 ? easy : l;
+    var q = pool[Math.floor(Math.random() * pool.length)];
+    l.splice(l.indexOf(q), 1); if (!l.length) delete fresh[c][s]; if (out.indexOf(q) < 0) out.push(q);
+  }
+  due.slice(Math.ceil(n * .6)).concat(later).forEach(function (x) { if (out.length < n) out.push(x.q); });
+  out = Q.shuffle(out);
+  for (var i = 1; i < out.length; i++) if (out[i].c === out[i - 1].c) for (var j = i + 1; j < out.length; j++) if (out[j].c !== out[i - 1].c) { var t = out[i]; out[i] = out[j]; out[j] = t; break; }
+  // En musikfråga följs direkt av en fråga om tonsättaren.
+  out.slice().forEach(function (q) {
+    if (!q.n || !Q.by[q.n]) return; var f = Q.by[q.n], k = out.indexOf(f); if (k >= 0) out.splice(k, 1);
+    else if (out.length > 2) { for (var z = out.length - 1; z >= 0; z--) if (out[z] !== q && !out[z].n && !out[z].fol) { out.splice(z, 1); break; } }
+    out.splice(out.indexOf(q) + 1, 0, f);
+  });
+  return out.slice(0, n);
+};
+
+/* ---------- Bild från Wikipedia: huvudbilden i artikeln ---------- */
+Q.imgCache = {};
+Q.image = function (q) {
+  if (!q.img) return Promise.resolve(null);
+  if (q.img.f) return Promise.resolve('flaggor/' + q.img.f + '.svg');
+  if (Q.imgCache[q.id]) return Q.imgCache[q.id];
+  var api = 'https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=1000&titles=' + encodeURIComponent(q.img.w);
+  var p = Q.json(api).then(function (r) {
+    var pg = r.query.pages, k = Object.keys(pg)[0], t = pg[k].thumbnail; if (!t) throw Error('ingen bild'); return t.source;
+  }).then(function (u) { return new Promise(function (ok, no) { var i = new Image(); i.onload = function () { ok(u); }; i.onerror = function () { no(Error('bild')); }; i.src = u; }); });
+  p = Promise.race([p, new Promise(function (ok, no) { setTimeout(function () { no(Error('tid')); }, 9000); })]);
+  Q.imgCache[q.id] = p; p.then(null, function () { delete Q.imgCache[q.id]; }); return p;
+};
+Q.norm = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); };
+Q.lev = function (a, b) {
+  var p = [], i, j; for (j = 0; j <= b.length; j++) p[j] = j;
+  for (i = 1; i <= a.length; i++) { var d = p[0]; p[0] = i; for (j = 1; j <= b.length; j++) { var t = p[j]; p[j] = Math.min(p[j] + 1, p[j - 1] + 1, d + (a[i - 1] === b[j - 1] ? 0 : 1)); d = t; } }
+  return p[b.length];
+};
+// Förslag till rättning av fritt svar. Spelaren har alltid sista ordet.
+Q.match = function (given, right) {
+  var g = Q.norm(given), r = Q.norm(right); if (!g) return false; if (g === r) return true;
+  if (/^\d/.test(r) && r.indexOf(' ') < 0) return false;
+  var last = r.split(' ').pop(); if (r.split(' ').length <= 4 && last.length > 3 && Q.lev(g, last) <= (last.length > 6 ? 1 : 0)) return true;
+  return r.length > 4 && Q.lev(g, r) <= Math.floor(r.length / 6) + 1;
+};
+
+/* ---------- Förbindelsen ---------- */
+Q.b64 = function (u) { var s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); };
+Q.unb64 = function (s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
+Q.Net = function (code, host, onmsg, onstate) {
+  var self = this; self.on = false; self.idx = 0; self.dead = false;
+  var te = new TextEncoder(), key, topic, cl, tries = 0, brokers = Q.BROKERS;
+  var m = location.search.match(/[?&]broker=([\w.:-]+)/); if (m) { var hp = m[1].split(':'); brokers = [{ h: hp[0], p: +hp[1], plain: true }]; }
+  var sha = function (s) { return crypto.subtle.digest('SHA-256', te.encode(s)); };
+  self.ready = Promise.all([sha('rum:' + code), sha('nyckel:' + code)]).then(function (r) {
+    topic = 'quiztranaren/' + Array.prototype.map.call(new Uint8Array(r[0]).slice(0, 12), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+    return crypto.subtle.importKey('raw', r[1], 'AES-GCM', false, ['encrypt', 'decrypt']);
+  }).then(function (k) { key = k; });
+  function connect() {
+    if (self.dead) return; var b = brokers[self.idx % brokers.length];
+    cl = new Paho.Client(b.h, b.p, '/mqtt', 'qt' + Q.rid(12)); var mine = cl;
+    cl.onConnectionLost = function () { if (mine !== cl) return; self.on = false; onstate(false); setTimeout(connect, 1500); };
+    cl.onMessageArrived = function (msg) {
+      var raw; try { raw = Q.unb64(msg.payloadString); } catch (e) { return; }
+      crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12)).then(function (d) { onmsg(JSON.parse(new TextDecoder().decode(d))); }).then(null, function (e) { if (e && e.name !== 'OperationError') console.error(e); });
+    };
+    cl.connect({
+      useSSL: !b.plain, timeout: 7, keepAliveInterval: 25, cleanSession: true,
+      onSuccess: function () { if (mine !== cl) return; tries = 0; self.on = true; cl.subscribe(topic + (host ? '/upp' : '/ner')); onstate(true, self.idx % brokers.length); },
+      onFailure: function () { if (mine !== cl) return; tries++; if (!self.locked) self.idx++; onstate(false, null, tries); setTimeout(connect, Math.min(1000 * tries, 6000)); }
+    });
+  }
+  self.start = function (i) { self.idx = i || 0; self.ready.then(connect, function () { onstate(false, null, 99); }); };
+  self.hop = function () { self.idx++; var o = cl; cl = null; self.on = false; try { o.disconnect(); } catch (e) { } connect(); };
+  self.close = function () { self.dead = true; var o = cl; cl = null; try { o.disconnect(); } catch (e) { } };
+  self.send = function (o) {
+    if (!self.on) return false; var iv = crypto.getRandomValues(new Uint8Array(12));
+    crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, key, te.encode(JSON.stringify(o))).then(function (c) {
+      var d = new Uint8Array(c), u = new Uint8Array(12 + d.length); u.set(iv); u.set(d, 12);
+      var ms = new Paho.Message(Q.b64(u)); ms.destinationName = topic + (host ? '/ner' : '/upp'); try { cl.send(ms); } catch (e) { }
+    }); return true;
+  };
+};
+Q.boot = function () {
+  if (!window.crypto || !crypto.subtle || !window.fetch) { Q.show(Q.el('div', { class: 'mid' }, [Q.el('h1', {}, 'Webbläsaren är för gammal'), Q.el('p', {}, 'Öppna sidan på en dator eller mobil och spegla skärmen till tv:n i stället.')]), 'tv'); return; }
+  var h = location.hash.slice(1), m = h.match(/^([a-z0-9]{6})-(\d)$/);
+  if (m) Q.phone(m[1], +m[2]); else if (h === 'spela' || (matchMedia('(max-width:700px)').matches && h !== 'tv')) Q.phone(); else Q.tv();
+  addEventListener('hashchange', function () { location.reload(); });
+};
