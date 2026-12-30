@@ -2,14 +2,14 @@
 Q.tv = function () {
   var el = Q.el, code = Q.load('kod', null); if (!/^[a-z0-9]{6}$/.test(code || '')) { code = Q.rid(6); Q.save('kod', code); }
   var conf = Q.load('val', null) || { n: 12, cats: Q.CK.slice(), mode: 'flerval' };
-  var ph = 'lobby', players = {}, set = [], i = 0, ans = {}, res = {}, miss = [], ri = 0, rshow = false, score = {}, audio = null, online = false, bi = 0, cur = null, busy = false, started = false;
+  var ph = 'lobby', players = {}, set = [], i = 0, ans = {}, res = {}, miss = [], ri = 0, rshow = false, score = {}, audio = null, online = false, bi = 0, cur = null, busy = false, started = false, slut = false;
   var base = location.href.split('#')[0], ROOMS = Q.load('rum', ['Ytterdörren', 'Hallen', 'Köket', 'Soffan', 'Badrummet', 'Sängen', 'Fönstret', 'Balkongen']);
   var net = new Q.Net(code, true, got, function (on, idx) { online = on; if (on) { bi = idx; net.locked = true; push(); } if (ph === 'lobby') draw(); });
   Q.debug = { state: function () { return { ph: ph, i: i, set: set, players: players, res: res, miss: miss }; } };
 
   function active() { return Object.keys(players).filter(function (p) { return Date.now() - players[p].seen < 45000; }); }
   function pub() {
-    var o = { t: 'st', ph: ph, i: i, n: set.length, conf: conf, pl: Object.keys(players).map(function (p) { return { id: p, n: players[p].n, s: score[p] || 0, a: !!ans[p], on: Date.now() - players[p].seen < 45000 }; }), known: Object.keys(Q.log).map(function (p) { return { id: p, n: Q.log[p].n }; }), busy: busy };
+    var o = { t: 'st', ph: ph, i: i, n: set.length, conf: conf, pl: Object.keys(players).map(function (p) { return { id: p, n: players[p].n, s: score[p] || 0, a: !!ans[p], on: Date.now() - players[p].seen < 45000 }; }), known: Object.keys(Q.log).map(function (p) { return { id: p, n: Q.log[p].n }; }), busy: busy, slut: slut };
     if (cur && (ph === 'q' || ph === 'rev')) { o.q = cur.q.id; o.o = cur.o; o.mode = cur.mode; }
     if (ph === 'rev') o.res = res; if (ph === 'recall') { o.ri = ri; o.rn = miss.length; o.rs = rshow; } if (ph === 'end') o.miss = miss.length;
     return o;
@@ -31,7 +31,7 @@ Q.tv = function () {
     else if (!players[p]) { net.send({ t: 'vem', to: p }); }
     else if (m.t === 'ans' && ph === 'q' && m.i === i && m.q === cur.q.id) { ans[p] = { v: m.v }; tick(); push(); var ac = active(); if (ac.length && ac.every(function (x) { return ans[x]; })) setTimeout(function () { if (ph === 'q' && m.i === i) reveal(); }, 900); }
     else if (m.t === 'self' && ph === 'rev' && m.i === i && res[p]) { res[p].ok = !!m.ok; res[p].self = true; draw(); push(); }
-    else if (m.t === 'conf' && ph === 'lobby') { var c = m.c || {}; var cs = Q.CK.filter(function (x) { return (c.cats || []).indexOf(x) >= 0; }); conf = { n: Math.max(5, Math.min(20, +c.n || 12)), cats: cs.length ? cs : Q.CK.slice(), mode: c.mode === 'fritt' ? 'fritt' : 'flerval' }; Q.save('val', conf); draw(); push(); }
+    else if (m.t === 'conf' && ph === 'lobby') { var c = m.c || {}; var cs = Q.CK.filter(function (x) { return (c.cats || []).indexOf(x) >= 0; }); conf = { n: Math.max(5, Math.min(20, +c.n || 12)), cats: cs.length ? cs : Q.CK.slice(), mode: c.mode === 'fritt' ? 'fritt' : 'flerval', ny: !!c.ny }; slut = false; Q.save('val', conf); draw(); push(); }
     else if (m.t === 'cmd' && (m.ph === ph)) cmd(m.c);
   }
   function cmd(c) {
@@ -45,14 +45,15 @@ Q.tv = function () {
     else if (ph === 'end' || ph === 'stats') { ph = 'lobby'; cur = null; draw(); push(); }
   }
   function start() {
-    var ps = active(); if (!ps.length || busy) return; busy = true; draw(); push();
-    set = Q.choose(ps, conf.n, conf.cats); i = 0; miss = []; score = {};
+    var ps = active(); if (!ps.length || busy) return; slut = false;
+    var pick = Q.choose(ps, conf.n, conf.cats, 0, conf.ny); if (!pick.length) { slut = true; draw(); push(); return; }
+    set = pick; busy = true; draw(); push(); i = 0; miss = []; score = {};
     // Bilderna hämtas i förväg. En bild som inte går att visa byts mot en fråga utan bild.
     Promise.all(set.map(function (q) { return Q.image(q).then(function () { return q; }, function () { return null; }); })).then(function (ok) {
-      var used = {}; set.forEach(function (q) { used[q.id] = 1; });
+      var used = {}, spare = Q.choose(ps, 80, conf.cats, 0, conf.ny).filter(function (x) { return !(x.img && x.img.w); }); set.forEach(function (q) { used[q.id] = 1; });
       set = ok.map(function (q, k) {
-        if (q) return q; var c = set[k].c, alt = Q.shuffle(Q.bank.filter(function (x) { return x.c === c && !(x.img && x.img.w) && !used[x.id]; }))[0] || Q.shuffle(Q.bank.filter(function (x) { return !(x.img && x.img.w) && !used[x.id]; }))[0]; used[alt.id] = 1; return alt;
-      }); busy = false; ask();
+        if (q) return q; var alt = spare.filter(function (x) { return x.c === set[k].c && !used[x.id]; })[0] || spare.filter(function (x) { return !used[x.id]; })[0]; if (!alt) return null; used[alt.id] = 1; return alt;
+      }).filter(Boolean); busy = false; if (set.length) ask(); else { draw(); push(); }
     });
   }
   function ask() {
@@ -101,7 +102,7 @@ Q.tv = function () {
     var q = cur && cur.q, col = q ? Q.CATS[q.c].c : '';
     if (ph === 'lobby') {
       Q.show([el('div', { class: 'vanster' }, [el('h1', {}, 'Quiztränaren'), el('p', { class: 'ing' }, 'Skanna koden med mobilen för att vara med.'), el('div', { class: 'spelare' }),
-        el('p', { class: 'val' }, conf.n + ' frågor, ' + (conf.mode === 'fritt' ? 'fria svar' : 'flervalsfrågor') + '. ' + (conf.cats.length === 6 ? 'Alla kategorier.' : conf.cats.map(function (c) { return Q.CATS[c].n; }).join(', ') + '.')),
+        el('p', { class: 'val' }, conf.n + ' frågor, ' + (conf.mode === 'fritt' ? 'fria svar' : 'flervalsfrågor') + '. ' + (conf.cats.length === 6 ? 'Alla kategorier.' : conf.cats.map(function (c) { return Q.CATS[c].n; }).join(', ') + '.') + (conf.ny ? ' Bara nya frågor.' : '')), slut ? el('p', { class: 'val' }, 'Ni har fått alla frågor i de valda kategorierna. Välj fler kategorier eller ta bort krysset vid Bara nya frågor.') : null,
         el('div', { class: 'rad' }, [btn(busy ? 'Hämtar bilder …' : 'Starta omgången', function () { unlock(); start(); }, 'stor'), btn('Statistik', function () { cmd('stats'); }, 'svag')])]),
       el('div', { class: 'hoger' }, online ? [qr(), el('p', { class: 'kod' }, ['Kod ', el('b', {}, code)]), el('p', { class: 'adr' }, base.replace(/^https?:\/\//, '').replace(/index\.html|\/$/g, ''))] : el('p', { class: 'vantar' }, net.idx > 2 ? 'Kommer inte åt anslutningsservern. Kontrollera internet, försöker igen …' : 'Ansluter …'))], 'tv lobby'); chips(); return;
     }
@@ -122,7 +123,7 @@ Q.tv = function () {
     }
     if (ph === 'end') {
       var ps = Object.keys(players).filter(function (p) { return Q.log[p] && Q.log[p].e.length; }).sort(function (a, b) { return (score[b] || 0) - (score[a] || 0); });
-      Q.show([el('h1', {}, 'Bra jobbat!'), el('ol', { class: 'poang' }, ps.map(function (p) { return el('li', {}, [el('span', {}, players[p].n), el('b', {}, (score[p] || 0) + ' av ' + set.length)]); })), el('p', { class: 'ing' }, 'Det ni missade kommer tillbaka om några timmar, sedan efter en dag, en vecka och en månad. Spelar ni igen i kväll eller i morgon fastnar det bäst.'), el('div', { class: 'rad' }, [btn('Till start', next, 'stor'), btn('Statistik', function () { ph = 'stats'; draw(); push(); }, 'svag')])], 'tv slut', '#7a2f4b');
+      Q.show([el('h1', {}, 'Bra jobbat!'), el('ol', { class: 'poang' }, ps.map(function (p) { return el('li', {}, [el('span', {}, players[p].n), el('b', {}, (score[p] || 0) + ' av ' + set.length)]); })), el('p', { class: 'ing' }, 'Det ni missade kommer tillbaka om några timmar, och en gång till efter en vecka. Det alla kunde kommer inte tillbaka.'), el('div', { class: 'rad' }, [btn('Till start', next, 'stor'), btn('Statistik', function () { ph = 'stats'; draw(); push(); }, 'svag')])], 'tv slut', '#7a2f4b');
     }
   }
   function unlock() { if (started) return; started = true; try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(null, function () { }); } catch (e) { } }

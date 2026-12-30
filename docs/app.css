@@ -46,6 +46,8 @@ details{margin-top:18px}summary{cursor:pointer;padding:8px 0;font-weight:700}aud
 
 .mob .krok{border-radius:14px;padding:14px 16px;margin-top:20px}.mob .krok h2,.mob .fakta h2{font-size:15px}.mob .krok strong{font-size:20px;margin-top:4px}.mob .krok p{font-size:18px;line-height:1.35;margin-top:4px}.mob .fakta{margin-top:18px;border-left-width:4px;padding-left:14px}.mob .fakta p{font-size:17px;line-height:1.45;margin-top:2px}
 
+.mob input[type=checkbox]{width:26px;height:26px;padding:0;margin:0 12px 0 0;flex:none;accent-color:#ffcf4a}.kryss{display:flex;align-items:center;margin-top:20px;padding:12px 14px;border-radius:12px;background:rgba(255,246,227,.16);cursor:pointer}.kryss small{display:block;font-size:15px;opacity:.9}
+
 /* Statistik, ljus yta */
 .ljus{color:#1f2a24}.tv.ljus{overflow:auto}.ljus .liten{background:#efe5cf;color:#1f2a24}.ljus .liten.vald{background:#1f2a24;color:#fff6e3}.ljus select{background:#efe5cf}
 .stat h3{font-size:20px;margin:26px 0 8px}.stat .filter{margin-top:16px}.tomt{margin:24px 0}.stat .siffror{display:flex;flex-wrap:wrap;margin:10px -8px}.siffra{flex:1 1 220px;margin:8px;background:#f3e9d3;border-radius:14px;padding:16px 18px;font-size:16px}.siffra>*{display:block}.siffra b{font-size:44px;line-height:1.1}.siffra i{display:inline-block;width:12px;height:12px;border-radius:6px;margin-right:8px}.siffra .namn{font-weight:700;font-size:18px}

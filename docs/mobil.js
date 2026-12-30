@@ -27,7 +27,7 @@ Q.phone = function (code, bi) {
   document.addEventListener('visibilitychange', function () { if (!document.hidden && joined) hi(); });
 
   function draw() {
-    var key = JSON.stringify([tab, on, !!st, st && [st.ph, st.i, st.q, st.conf, st.ri, st.rs, st.busy, st.miss, st.ph === 'rev' && st.res[me.p], st.ph === 'lobby' && st.pl, !joined && st.known, st.o], mine && mine.sent, joined, joined ? 0 : tries > 2]);
+    var key = JSON.stringify([tab, on, !!st, st && [st.ph, st.i, st.q, st.conf, st.ri, st.rs, st.busy, st.slut, st.miss, st.ph === 'rev' && st.res[me.p], st.ph === 'lobby' && st.pl, !joined && st.known, st.o], mine && mine.sent, joined, joined ? 0 : tries > 2]);
     if (key === drawn) return; if (drawn && document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName) && !(st && st.ph !== 'lobby' && joined)) { if (!joined && document.activeElement.value) return; }
     drawn = key; var q = st && st.q && Q.by[st.q], col = q ? Q.CATS[q.c].c : '';
     if (tab === 'stats') { Q.show([el('div', { class: 'rubrik' }, [el('h1', {}, 'Er utveckling'), btn('Stäng', function () { tab = null; draw(); }, 'liten')]), Q.stats(), backup()], 'mob ljus', '#fffaf0'); return; }
@@ -55,12 +55,14 @@ Q.phone = function (code, bi) {
     Q.show(el('form', { class: 'mid', on: { submit: function (e) { e.preventDefault(); var v = inp.value.trim(); if (v) { inp.blur(); join(me.p, v); } } } }, [el('h1', {}, 'Vem är du?')].concat(kn.map(function (x) { return btn(x.n, function (e) { e.preventDefault(); join(x.id, x.n); }, 'svag'); }), [kn.length ? el('p', {}, 'Eller ny spelare:') : null, inp, el('button', { class: 'stor' }, 'Gå med')])), 'mob');
   }
   function lobby() {
-    var c = st.conf, set = function (k, v) { var n = { n: c.n, cats: c.cats, mode: c.mode }; n[k] = v; send({ t: 'conf', c: n }); };
+    var c = st.conf, set = function (k, v) { var n = { n: c.n, cats: c.cats, mode: c.mode, ny: c.ny }; n[k] = v; send({ t: 'conf', c: n }); };
     var ch = function (l, v, k) { return btn(l, function () { set(k, v); }, 'liten' + (c[k] === v ? ' vald' : '')); };
     Q.show([el('div', { class: 'rubrik' }, [el('h1', {}, 'Hej ' + me.n), btn('Byt', function () { me = { p: Q.rid(8), n: '' }; try { localStorage.removeItem('qt.jag'); } catch (e) { } joined = false; draw(); }, 'liten')]), el('p', {}, 'Med nu: ' + st.pl.filter(function (x) { return x.on; }).map(function (x) { return x.n; }).join(', ')),
       el('h3', {}, 'Antal frågor'), el('div', { class: 'filter' }, [ch('10', 10, 'n'), ch('12', 12, 'n'), ch('15', 15, 'n')]),
       el('h3', {}, 'Svara'), el('div', { class: 'filter' }, [ch('Med alternativ', 'flerval', 'mode'), ch('Fritt, som på quizet', 'fritt', 'mode')]),
       el('h3', {}, 'Kategorier'), el('div', { class: 'filter' }, Q.CK.map(function (k) { var s = c.cats.indexOf(k) >= 0; return el('button', { class: 'liten kat' + (s ? ' vald' : ''), style: s ? 'background:' + Q.CATS[k].c : '', 'aria-pressed': s ? 'true' : 'false', on: { click: function () { var n = s ? c.cats.filter(function (x) { return x !== k; }) : c.cats.concat(k); if (n.length) set('cats', n); else note('Minst en kategori behövs.'); } } }, Q.CATS[k].n); })),
+      el('label', { class: 'kryss' }, [el('input', { type: 'checkbox', id: 'ny', checked: !!c.ny, on: { change: function (e) { set('ny', e.target.checked); } } }), el('span', {}, [el('b', {}, 'Bara nya frågor'), el('small', {}, 'Hoppar även över det ni har missat')])]),
+      st.slut ? el('p', { class: 'dom' }, 'Ni har fått alla frågor i de valda kategorierna. Välj fler kategorier eller ta bort krysset.') : null,
       btn(st.busy ? 'Hämtar bilder …' : 'Starta omgången', function () { cmd('start'); }, 'stor', st.busy), btn('Statistik', function () { tab = 'stats'; draw(); }, 'svag'), el('p', { class: 'kalla' }, el('a', { href: 'om.html' }, 'Om appen, minnestekniken och källorna'))], 'mob');
   }
   function answer(v) { mine = { v: v, sent: true }; send({ t: 'ans', i: st.i, q: st.q, v: v }); draw(); }

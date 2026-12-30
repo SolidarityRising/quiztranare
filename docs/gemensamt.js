@@ -8,8 +8,8 @@ Q.CK = Object.keys(Q.CATS);
 // Gratis publika MQTT-servrar som vidarebefordrar meddelanden. Allt innehåll krypteras med rumskoden innan det skickas.
 Q.BROKERS = [{ h: 'broker.emqx.io', p: 8084 }, { h: 'broker.hivemq.com', p: 8884 }, { h: 'test.mosquitto.org', p: 8081 }];
 Q.HOUR = 3600e3; Q.DAY = 24 * Q.HOUR;
-// von Essens tumregel: efter några timmar, en dag, en vecka och en månad. Sedan var tredje månad.
-Q.STEPS = [4 * Q.HOUR, Q.DAY, 7 * Q.DAY, 30 * Q.DAY, 90 * Q.DAY];
+// Bara det någon har missat kommer tillbaka: efter några timmar och, om det blir rätt, en gång till efter en vecka.
+Q.STEPS = [4 * Q.HOUR, 7 * Q.DAY];
 
 Q.el = function (tag, attr, kids) {
   var e = document.createElement(tag); attr = attr || {};
@@ -69,39 +69,50 @@ Q.counts = function () { var o = {}; for (var p in Q.log) o[p] = Q.log[p].e.leng
 Q.logParts = function () {
   var out = []; for (var p in Q.log) { var e = Q.log[p].e; for (var i = 0; i === 0 || i < e.length; i += 200) out.push({ pid: p, n: Q.log[p].n, e: e.slice(i, i + 200) }); } return out;
 };
+// Minnet för en spelare: l = rätt i rad, ok = kan frågan (rätt från början, eller två rätt i rad efter en miss).
+// Svar under samma namn räknas ihop, så att en ny mobil inte nollställer det spelaren kan.
 Q.memory = function (pid) {
-  var m = {}, p = Q.log[pid]; if (!p) return m;
-  p.e.forEach(function (x) { var s = m[x[1]] || (m[x[1]] = { l: 0, t: 0 }); s.l = x[2] ? s.l + 1 : 0; s.t = x[0]; });
-  for (var k in m) m[k].due = m[k].t + Q.STEPS[Math.min(m[k].l, 4)];
+  var m = {}, p = Q.log[pid]; if (!p) return m; var key = function (x) { return String(x.n || '').trim().toLowerCase(); }, ev = [];
+  for (var o in Q.log) if (o === pid || key(p) && key(Q.log[o]) === key(p)) ev = ev.concat(Q.log[o].e);
+  ev.sort(function (a, b) { return a[0] - b[0]; }).forEach(function (x) { var s = m[x[1]] || (m[x[1]] = { l: 0, t: 0, miss: false }); if (x[2]) s.l++; else { s.l = 0; s.miss = true; } s.t = x[0]; });
+  for (var k in m) { m[k].ok = m[k].l >= (m[k].miss ? 2 : 1); m[k].due = m[k].ok ? Infinity : m[k].t + Q.STEPS[m[k].l]; }
   return m;
 };
-// Väljer frågor: förfallna repetitioner först (högst 60 %), sedan nya, blandade över kategorier och undergrupper.
-Q.choose = function (pids, n, cats, now) {
-  now = now || Date.now(); var mem = pids.map(Q.memory), due = [], fresh = {}, later = [];
+// Frågor som prövar samma sak, till exempel "huvudstaden i X" och "Y är huvudstad i".
+Q.twin = function (q) { var p = q.id.slice(0, 4), r = q.id.slice(4), t = { 'cap-': 'h', 'rev-': 'h', 'kar-': 'p', 'mar-': 'p', 'lan-': 'l', 'lam-': 'l' }[p]; return t ? t + r : q.id; };
+// Samma land, stad eller tonsättare ska inte komma två gånger i samma omgång.
+Q.topic = function (q) { var p = q.id.slice(0, 4), r = q.id.slice(4); return /^(cap|rev|kap|fla)-/.test(p) ? 'land' + r : /^st[al]-/.test(p) ? 'stad' + r : q.n || Q.twin(q); };
+// Väljer frågor: högst en tredjedel som någon har missat och som är dags att repetera, resten nya.
+// Det alla kan kommer bara tillbaka när allt annat är slut. Med onlyNew kommer aldrig en fråga som någon har fått förut.
+Q.choose = function (pids, n, cats, now, onlyNew) {
+  now = now || Date.now(); var mem = pids.map(Q.memory), due = [], fresh = {}, twins = [], wait = [], known = [], seen = {}, topics = {}, out = [];
+  var isSeen = function (q) { return mem.some(function (m) { return m[q.id]; }); };
+  Q.bank.forEach(function (q) { if (isSeen(q)) seen[Q.twin(q)] = 1; });
   Q.bank.forEach(function (q) {
     if (cats.indexOf(q.c) < 0) return;
-    var d = Infinity, unseen = false;
-    mem.forEach(function (m) { if (m[q.id]) d = Math.min(d, m[q.id].due); else unseen = true; });
-    if (d <= now) due.push({ q: q, d: d });
-    else if (d === Infinity) { var c = fresh[q.c] || (fresh[q.c] = {}); (c[q.s] = c[q.s] || []).push(q); }
-    else later.push({ q: q, d: d });
+    if (!isSeen(q)) { if (seen[Q.twin(q)]) twins.push(q); else { var c = fresh[q.c] || (fresh[q.c] = {}); (c[q.s] = c[q.s] || []).push(q); } return; }
+    if (onlyNew) return;
+    var d = Infinity, t = 0; mem.forEach(function (m) { var x = m[q.id]; if (x) { d = Math.min(d, x.due); t = Math.max(t, x.t); } });
+    if (d <= now) due.push({ q: q, d: d }); else if (d < Infinity) wait.push({ q: q, d: d }); else known.push({ q: q, d: t });
   });
-  due.sort(function (a, b) { return a.d - b.d; }); later.sort(function (a, b) { return a.d - b.d; });
-  var out = due.slice(0, Math.ceil(n * .6)).map(function (x) { return x.q; }), order = Q.shuffle(cats), guard = 0;
-  while (out.length < n && guard++ < 500) {
+  var byD = function (a, b) { return a.d - b.d; }, get = function (x) { return x.q; };
+  var add = function (q) { var t = Q.topic(q); if (out.length >= n || topics[t] || out.indexOf(q) >= 0) return false; topics[t] = 1; out.push(q); return true; };
+  due = due.sort(byD).map(get); var max = Math.ceil(n / 3); due.forEach(function (q) { if (out.length < max) add(q); });
+  var order = Q.shuffle(cats), guard = 0;
+  while (out.length < n && guard++ < 3000) {
     var c = order[guard % order.length], subs = Object.keys(fresh[c] || {}); if (!subs.length) continue;
     var s = subs[Math.floor(Math.random() * subs.length)], l = fresh[c][s];
     // De mest kända länderna kommer före de mindre kända.
     var easy = l.filter(function (q) { return q.l !== 2; }), pool = easy.length && Math.random() < .9 ? easy : l;
     var q = pool[Math.floor(Math.random() * pool.length)];
-    l.splice(l.indexOf(q), 1); if (!l.length) delete fresh[c][s]; if (out.indexOf(q) < 0) out.push(q);
+    l.splice(l.indexOf(q), 1); if (!l.length) delete fresh[c][s]; add(q);
   }
-  due.slice(Math.ceil(n * .6)).concat(later).forEach(function (x) { if (out.length < n) out.push(x.q); });
+  Q.shuffle(twins).concat(due, wait.sort(byD).map(get), known.sort(byD).map(get)).forEach(add);
   out = Q.shuffle(out);
   for (var i = 1; i < out.length; i++) if (out[i].c === out[i - 1].c) for (var j = i + 1; j < out.length; j++) if (out[j].c !== out[i - 1].c) { var t = out[i]; out[i] = out[j]; out[j] = t; break; }
-  // En musikfråga följs direkt av en fråga om tonsättaren.
+  // En musikfråga följs direkt av en fråga om tonsättaren, om ingen har fått den förut.
   out.slice().forEach(function (q) {
-    if (!q.n || !Q.by[q.n]) return; var f = Q.by[q.n], k = out.indexOf(f); if (k >= 0) out.splice(k, 1);
+    if (!q.n || !Q.by[q.n] || isSeen(Q.by[q.n])) return; var f = Q.by[q.n], k = out.indexOf(f); if (k >= 0) out.splice(k, 1);
     else if (out.length > 2) { for (var z = out.length - 1; z >= 0; z--) if (out[z] !== q && !out[z].n && !out[z].fol) { out.splice(z, 1); break; } }
     out.splice(out.indexOf(q) + 1, 0, f);
   });

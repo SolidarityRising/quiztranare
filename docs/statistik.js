@@ -16,8 +16,8 @@
       [[0, 'Hela tiden'], [90, '3 månader'], [30, '30 dagar']].forEach(function (x) { f.appendChild(el('button', { class: 'liten' + (days === x[0] ? ' vald' : ''), 'aria-pressed': days === x[0] ? 'true' : 'false', on: { click: function () { days = x[0]; render(); } } }, x[1])); });
       var s = el('select', { 'aria-label': 'Kategori', on: { change: function () { cat = s.value; render(); } } }, [el('option', { value: 'alla' }, 'Alla kategorier')].concat(Q.CK.map(function (c) { return el('option', { value: c }, Q.CATS[c].n); }))); s.value = cat; f.appendChild(s); root.appendChild(f);
       root.appendChild(el('div', { class: 'siffror' }, ps.map(function (p) {
-        var t = sum(ev[p]), m = Q.memory(p), sit = 0; for (var k in m) if (m[k].l >= 3) sit++;
-        return el('div', { class: 'siffra' }, [el('span', { class: 'namn' }, [el('i', { style: 'background:' + Q.playerColor(p) }), Q.log[p].n]), el('b', {}, t.p == null ? 'Inga svar' : t.p + ' %'), el('span', {}, t.r + ' rätt, ' + t.f + ' fel'), el('span', {}, sit + ' frågor sitter (minst tre rätt i rad)')]);
+        var t = sum(ev[p]), m = Q.memory(p), sit = 0; for (var k in m) if (m[k].ok) sit++;
+        return el('div', { class: 'siffra' }, [el('span', { class: 'namn' }, [el('i', { style: 'background:' + Q.playerColor(p) }), Q.log[p].n]), el('b', {}, t.p == null ? 'Inga svar' : t.p + ' %'), el('span', {}, t.r + ' rätt, ' + t.f + ' fel'), el('span', {}, 'Kan ' + sit + ' frågor')]);
       })));
       root.appendChild(el('h3', {}, 'Andel rätt per vecka')); root.appendChild(line(ps, ev));
       root.appendChild(el('h3', {}, 'Rätt och fel per kategori'));

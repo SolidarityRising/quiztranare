@@ -12,7 +12,7 @@ await tv.waitForFunction(()=>document.querySelectorAll('.spelare span').length==
 if(mode=='fritt')await ph[0].click('text=Fritt, som på quizet');await tv.waitForFunction(m=>JSON.parse(localStorage['qt.val']||'{"mode":"flerval"}').mode==m,mode);
 // tvinga fram minst en av varje frågetyp
 await tv.evaluate(()=>{const o=Q.choose;Q.choose=(a,n,c)=>{const g=f=>Q.shuffle(Q.bank.filter(f))[0];return [g(q=>q.id=='kap-SE'),g(q=>q.au),g(q=>q.id=='fla-NO'),g(q=>q.id.startsWith('kon')),g(q=>q.show&&q.show.s),g(q=>q.show&&q.show.t),g(q=>q.c=='religion'&&/fem grund/.test(q.q)),g(q=>q.m&&q.m.t),g(q=>q.id.startsWith('lan')),g(q=>q.s=='Samiskt')];};});
-await ph[1].click('text=Starta omgången');
+await ph[0].check('#ny');await tv.waitForSelector('text=Bara nya frågor');await shot(ph[0],'m-kryss');await ph[1].click('text=Starta omgången');
 for(let i=0;i<10;i++){await tv.waitForFunction(i=>{const s=Q.debug.state();return s.ph=='q'&&s.i==i},i);const q=await tv.evaluate(i=>Q.debug.state().set[i],i);
  for(let k=0;k<2;k++){const p=ph[k];await p.waitForFunction(t=>document.querySelector('h1').textContent==t&&/Fråga/.test(document.body.textContent),q.q);if(i==0&&k==0||k==0&&(i==1||i==6))await shot(p,'m-q'+i);
   if(q.m){const bx=await p.locator('canvas').boundingBox();await p.touchscreen.tap(bx.x+bx.width*(k?.3:.5),bx.y+bx.height*(k?.5:.42));if(i==0&&k==0)await shot(p,'m-karta');await p.click('text=Lås nålen');}
