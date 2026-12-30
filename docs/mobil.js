@@ -69,7 +69,7 @@ Q.phone = function (code, bi) {
   function question(q, col) {
     var h = [el('p', { class: 'sm' }, 'Fråga ' + (st.i + 1) + ' av ' + st.n), el('h1', { class: 'fr' }, q.q)];
     if (mine && mine.sent) { h.push(el('p', { class: 'skickat' }, 'Ditt svar är skickat' + (typeof mine.v === 'string' ? ': ' + mine.v : '') + '.'), btn('Ändra', function () { mine = null; draw(); }, 'liten'), btn('Visa svaret nu', function () { cmd('next'); }, 'svag')); return Q.show(h, 'mob', col); }
-    if (q.au) { var a = el('audio', { controls: true, preload: 'none', src: 'audio/' + q.au + '.mp3' }); h.push(btn('Spela igen på tv:n', function () { cmd('play'); }, 'liten'), el('details', {}, [el('summary', {}, 'Inget ljud på tv:n? Lyssna här'), a])); }
+    if (Q.sound(q)) { var a = el('audio', { controls: true, preload: 'none', src: Q.sound(q, st.cl) }); h.push(btn('Spela igen på tv:n', function () { cmd('play'); }, 'liten'), el('details', {}, [el('summary', {}, 'Inget ljud på tv:n? Lyssna här'), a])); }
     if (st.mode === 'karta') {
       var p = null, ok = btn('Lås nålen', function () { answer(p); }, 'stor', true), mp = new Q.Map({ view: q.m.v, onpick: function (x) { p = x; ok.disabled = false; } });
       h.push(el('div', { class: 'kartram' }, [mp, el('div', { class: 'zoom' }, [el('button', { 'aria-label': 'Zooma in', on: { click: function () { mp.zoom(1.6); } } }, '+'), el('button', { 'aria-label': 'Zooma ut', on: { click: function () { mp.zoom(1 / 1.6); } } }, '−')])]), ok);
@@ -84,7 +84,7 @@ Q.phone = function (code, bi) {
     if (r && st.mode === 'fritt') h.push(el('div', { class: 'filter' }, [btn('Jag hade rätt', function () { send({ t: 'self', i: st.i, ok: true }); }, 'liten' + (r.ok ? ' vald' : '')), btn('Jag hade fel', function () { send({ t: 'self', i: st.i, ok: false }); }, 'liten' + (r.ok ? '' : ' vald'))]));
     h.push(btn('Nästa', function () { cmd('next'); }, 'stor'));
     var own = Q.hooks[q.id]; if (own || q.h) h.push(el('div', { class: 'krok' }, [el('h2', {}, own ? 'Er egen minneskrok' : 'Minneskrok'), !own && q.hw ? el('strong', {}, q.hw) : null, el('p', {}, own || q.h)]));
-    h.push(Q.about(q));
+    h.push(Q.about(q)); if (q.tal) { h.push(Q.said(q, st.cl), el('h3', {}, 'Hör alla klippen')); q.tal.forEach(function (c, k) { h.push(el('audio', { controls: true, preload: 'none', src: Q.sound(q, k) })); }); }
     var t = el('textarea', { id: 'krok', rows: 3, maxlength: 240, 'aria-label': 'Egen minneskrok', placeholder: 'Det första du tänker på, gärna knasigt' }); t.value = Q.hooks[q.id] || '';
     h.push(el('details', { open: !q.h && !Q.hooks[q.id] }, [el('summary', {}, 'Skriv en egen minneskrok'), t, btn('Spara kroken', function () { t.blur(); send({ t: 'hook', q: q.id, h: t.value.trim() }); note('Sparat. Den visas nästa gång också.'); }, 'liten')]));
     h.push(el('p', { class: 'kalla' }, ['Källa: ', el('a', { href: q.src[1], target: '_blank', rel: 'noopener' }, q.src[0]), q.s2 ? ' och ' : null, q.s2 ? el('a', { href: q.s2[1], target: '_blank', rel: 'noopener' }, q.s2[0]) : null])); Q.show(h, 'mob', col);

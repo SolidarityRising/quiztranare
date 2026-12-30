@@ -110,6 +110,13 @@ for(const q of Q){const p=q.id.slice(0,3),r=q.id[3]=='-'?q.id.slice(4):'';let k,
   if(u)q.s2=['Wikipedia: '+u.slice(3),'https://'+u.slice(0,2)+'.wikipedia.org/wiki/'+encodeURIComponent(u.slice(3).replace(/ /g,'_'))];
   if(!(/^(mus|kon|tra)/.test(p)&&r))delete q.f;}
 for(const k in K)if(!used.has(k)&&!/^sta:/.test(k))console.log('OANVÄND',k);
+// 7. Språk: riktiga röster ur FLEURS och Wikitongues (tal/klipp.json, bank/sprak.txt)
+const TAL=JSON.parse(fs.readFileSync(__dirname+'/tal/klipp.json')),ALT={mandarin:['kinesiska','rikskinesiska'],kantonesiska:['kinesiska kantonesiska'],persiska:['farsi','dari'],serbiska:['kroatiska','bosniska','serbokroatiska'],kroatiska:['serbiska','bosniska','serbokroatiska'],hindi:['urdu','hindustani'],urdu:['hindi','hindustani'],indonesiska:['malajiska'],kymriska:['walesiska'],iriska:['gaeliska','irländska','iriska gaeliska'],'skotsk gaeliska':['gaeliska','skotska'],kurmanji:['kurdiska'],sorani:['kurdiska'],filippinska:['tagalog'],yukatekiska:['maya','mayaspråk'],nordsamiska:['samiska'],'kapverdiska':['kapverdisk kreol','kreol'],katalanska:['katalan'],burmesiska:['myanmar']};
+for(const l of rd('sprak.txt').filter(x=>x[0]!='#')){const[c,a,w,lv,ws,mw,b,k,t]=l.split('|'),wt=TAL.wikitongues[c];
+  const tal=(TAL.fleurs[c]||[1,2,3].map(i=>({f:c+'-'+i}))).filter(x=>fs.existsSync(S+'tal/'+x.f+'.mp3'));if(!tal.length){console.log('SAKNAR KLIPP',c);continue;}
+  const u=x=>'https://'+x.slice(0,2)+'.wikipedia.org/wiki/'+encodeURIComponent(x.slice(3).replace(/ /g,'_')),q={id:'spr-'+c,c:'sprak',s:'Lyssna',q:'Vilket språk är det här?',a,w:ws.split(';').map(x=>x.trim()),tal,hw:mw,h:b,k,t,
+    src:wt?['Wikitongues ('+wt.licens+')','https://commons.wikimedia.org/wiki/'+encodeURIComponent(wt.fil.replace(/ /g,'_'))]:['FLEURS, Google (CC BY 4.0)','https://huggingface.co/datasets/google/fleurs'],s2:['Wikipedia: '+w.slice(3),u(w)]};
+  const al=ALT[a.toLowerCase().split(' (')[0]];if(al)q.alt=al;if(lv=='2')q.l=2;if(q.w.length!=3||q.w.includes(a))throw Error('fel alternativ '+c);Q.push(q);}
 geo.T=tg.T;fs.writeFileSync(S+'karta.json',JSON.stringify(geo));
 fs.writeFileSync(S+'fragor.json','[\n'+Q.map(q=>JSON.stringify(q)).join(',\n')+'\n]\n');
 const cnt={};Q.forEach(q=>{cnt[q.c]=cnt[q.c]||{};cnt[q.c][q.s]=(cnt[q.c][q.s]||0)+1;});console.log(Q.length,cnt);console.log('utan krok',Q.filter(q=>!q.h).length);

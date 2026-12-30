@@ -2,7 +2,7 @@
 var Q = {};
 Q.CATS = {
   religion: { n: 'Religion', c: '#7a2f4b' }, geografi: { n: 'Geografi', c: '#0f5c63' }, samhalle: { n: 'Samhälle', c: '#9a3f1d' },
-  kultur: { n: 'Kultur', c: '#5b3a8c' }, aktivism: { n: 'Aktivism', c: '#a8233a' }, sverige: { n: 'Sverige', c: '#1c4f91' }
+  kultur: { n: 'Kultur', c: '#5b3a8c' }, aktivism: { n: 'Aktivism', c: '#a8233a' }, sverige: { n: 'Sverige', c: '#1c4f91' }, sprak: { n: 'Språk', c: '#4d5a12' }
 };
 Q.CK = Object.keys(Q.CATS);
 // Gratis publika MQTT-servrar som vidarebefordrar meddelanden. Allt innehåll krypteras med rumskoden innan det skickas.
@@ -56,7 +56,12 @@ Q.loadBank = function () {
 Q.log = Q.load('log', {});
 Q.hooks = Q.load('krokar', {});
 /* Kort berättelse om svaret, samma på tv och mobil */
-Q.about = function (q) { var t = [q.f, q.t].filter(Boolean).join(' '); return t ? Q.el('div', { class: 'fakta' }, [Q.el('h2', {}, 'Värt att veta'), Q.el('p', {}, t)]) : null; };
+Q.about = function (q) { var t = [q.f, q.t].filter(Boolean).join(' '); return t || q.k ? Q.el('div', { class: 'fakta' }, [q.k ? Q.el('h2', {}, 'Så känner ni igen det') : null, q.k ? Q.el('p', {}, q.k) : null, Q.el('h2', {}, 'Värt att veta'), Q.el('p', {}, t)]) : null; };
+/* Ljudfiler: musik har en fil, språk har flera klipp och får ett slumpat per gång */
+Q.sound = function (q, clip) { return q.tal ? 'tal/' + q.tal[(clip || 0) % q.tal.length].f + '.mp3' : q.au ? 'audio/' + q.au + '.mp3' : null; };
+Q.clip = function (q) { return q.tal ? Math.floor(Math.random() * q.tal.length) : 0; };
+/* Det som sägs i klippet, med svensk översättning när den finns */
+Q.said = function (q, clip) { var c = q.tal && q.tal[(clip || 0) % q.tal.length]; return c && c.x ? Q.el('div', { class: 'sagt' }, [Q.el('p', { dir: 'auto' }, c.x), c.sv ? Q.el('p', { class: 'ov' }, 'Betyder ungefär: ' + c.sv) : null]) : null; };
 Q.addEvents = function (pid, name, ev) {
   var p = Q.log[pid] || (Q.log[pid] = { n: name, e: [] }), have = {}, added = 0;
   if (name) p.n = name;
@@ -139,7 +144,13 @@ Q.lev = function (a, b) {
   return p[b.length];
 };
 // Förslag till rättning av fritt svar. Spelaren har alltid sista ordet.
-Q.match = function (given, right) {
+Q.match = function (given, right, q) {
+  // Språknamn liknar varandra ("ryska", "norska"), så där godtas ett stavfel bara om det inte blir ett annat språk.
+  if (q && q.tal) {
+    var v = Q.norm(given), ok = [right].concat(right.split(/[()]/), q.alt || []).map(Q.norm).filter(Boolean); if (ok.indexOf(v) >= 0) return true;
+    if (v.length < 5 || Q.bank.some(function (x) { return x.tal && x !== q && x.a.split(/[()]/).map(Q.norm).indexOf(v) >= 0; })) return false;
+    return ok.some(function (o) { return Q.lev(v, o) <= 1; });
+  }
   var g = Q.norm(given), r = Q.norm(right); if (!g) return false; if (g === r) return true;
   if (/^\d/.test(r) && r.indexOf(' ') < 0) return false;
   var last = r.split(' ').pop(); if (r.split(' ').length <= 4 && last.length > 3 && Q.lev(g, last) <= (last.length > 6 ? 1 : 0)) return true;

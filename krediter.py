@@ -18,5 +18,9 @@ for l in open(here + '/bank/musik.txt', encoding='utf8'):
         src = f"Mutopia, notsatt av {g('maintainer') or 'okänd'}, {lic or 'se mutopiaproject.org'}"
     rows.append(f'<li>{html.escape(comp)}: {html.escape(name)}. <span>{html.escape(src)}</span></li>')
 page = open(here + '/om.mall.html', encoding='utf8').read().replace('<!--MUSIK-->', '\n'.join(rows))
+import json
+wt = json.load(open(here + '/tal/klipp.json', encoding='utf8'))['wikitongues']
+wt = [f"<li>{html.escape(v['fil'][5:-5])}. <span>{html.escape(v['av'])}, {html.escape(v['licens'])}, utdrag</span></li>" for c, v in wt.items() if os.path.exists(f'{here}/docs/tal/{c}-1.mp3')]
+page = page.replace('<!--WIKITONGUES-->', '<p>Övriga klipp är utdrag ur filmer från Wikitongues på Wikimedia Commons:</p><ul>' + '\n'.join(wt) + '</ul>' if wt else '')
 open(here + '/docs/om.html', 'w', encoding='utf8').write(page)
 print(len(rows), 'musikstycken')
