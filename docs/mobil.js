@@ -87,7 +87,9 @@ Q.phone = function (code, bi) {
     h.push(Q.about(q)); if (q.tal) { h.push(Q.said(q, st.cl), el('h3', {}, 'Hör alla klippen')); q.tal.forEach(function (c, k) { h.push(el('audio', { controls: true, preload: 'none', src: Q.sound(q, k) })); }); }
     var t = el('textarea', { id: 'krok', rows: 3, maxlength: 240, 'aria-label': 'Egen minneskrok', placeholder: 'Det första du tänker på, gärna knasigt' }); t.value = Q.hooks[q.id] || '';
     h.push(el('details', { open: !q.h && !Q.hooks[q.id] }, [el('summary', {}, 'Skriv en egen minneskrok'), t, btn('Spara kroken', function () { t.blur(); send({ t: 'hook', q: q.id, h: t.value.trim() }); note('Sparat. Den visas nästa gång också.'); }, 'liten')]));
-    h.push(el('p', { class: 'kalla' }, ['Källa: ', el('a', { href: q.src[1], target: '_blank', rel: 'noopener' }, q.src[0]), q.s2 ? ' och ' : null, q.s2 ? el('a', { href: q.s2[1], target: '_blank', rel: 'noopener' }, q.s2[0]) : null])); Q.show(h, 'mob', col);
+    h.push(el('p', { class: 'kalla' }, ['Källa: ', el('a', { href: q.src[1], target: '_blank', rel: 'noopener' }, q.src[0]), q.s2 ? ' och ' : null, q.s2 ? el('a', { href: q.s2[1], target: '_blank', rel: 'noopener' }, q.s2[0]) : null]));
+    if (q.s3 && q.s3.length) h.push(el('p', { class: 'kalla' }, ['Hur språket låter: '].concat(q.s3.reduce(function (o, x, i) { return o.concat(i ? ', ' : [], el('a', { href: x[1], target: '_blank', rel: 'noopener' }, x[0])); }, []))));
+    Q.show(h, 'mob', col);
   }
   function backup() {
     var f = el('input', { type: 'file', accept: '.json,application/json', id: 'fil', on: { change: function () { var r = new FileReader(); r.onload = function () { try { var n = Q.importText(r.result); note(n + ' svar lades till.'); hi(); drawn = ''; draw(); } catch (e) { note('Filen är ingen säkerhetskopia från Quiztränaren.'); } }; if (f.files[0]) r.readAsText(f.files[0]); } } });

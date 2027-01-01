@@ -13,3 +13,4 @@ Quizträning för två eller fler. Tv:n visar frågorna, mobilerna ansluter med 
 Mobilerna och tv:n talar via en öppen MQTT-server. Meddelandena krypteras med rumskoden. Statistiken sparas bara i era egna enheter.
 
 Musikklippen från MAESTRO har licensen CC BY-NC-SA 4.0. Övriga licenser står i `docs/om.html`.
+- Språkens ljud: sista fältet i `bank/sprak.txt` säger vilka källor som styrker "så känner du igen det" (W=WALS, P=PHOIBLE, sedan Wikipediaartikel). Länkarna byggs ur `verktyg/tal/ljudkallor.json`. `verktyg/tal/lyssna.py` låter taligenkänning (sherpa-onnx) jämföra klippen med texterna; kör den på nya klipp.
